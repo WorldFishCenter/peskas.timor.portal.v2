@@ -2,7 +2,7 @@
   "n_surveys": [
     {
       "Area": "Atauro island",
-      "n": 37508
+      "n": 37523
     },
     {
       "Area": "North Coast",
@@ -16,11 +16,11 @@
   "estimated_tons": [
     {
       "fish_group": "Small pelagics",
-      "tons": 30270
+      "tons": 30269
     },
     {
       "fish_group": "Large pelagics",
-      "tons": 10751
+      "tons": 10750
     },
     {
       "fish_group": "Small demersals",
@@ -32,21 +32,21 @@
     },
     {
       "fish_group": "Other",
-      "tons": 2964
+      "tons": 2972
     }
   ],
   "estimated_revenue": [
     {
       "Area": "Atauro island",
-      "Estimated revenue": 13507510
+      "Estimated revenue": 13507751
     },
     {
       "Area": "North Coast",
-      "Estimated revenue": 131149807
+      "Estimated revenue": 131152006
     },
     {
       "Area": "South Coast",
-      "Estimated revenue": 22701402
+      "Estimated revenue": 22701308
     }
   ],
   "catch_habitat": [
@@ -67,7 +67,7 @@
         },
         {
           "x": "Beach Seine",
-          "y": 1.832
+          "y": 1.833
         },
         {
           "x": "Cast Net",
@@ -113,11 +113,11 @@
         },
         {
           "x": "Gill Net",
-          "y": 1.412
+          "y": 1.413
         },
         {
           "x": "Beach Seine",
-          "y": 0.786
+          "y": 0.787
         },
         {
           "x": "Hand Line",
@@ -125,7 +125,7 @@
         },
         {
           "x": "Cast Net",
-          "y": 0.171
+          "y": 0.172
         },
         {
           "x": "Gleaning",
@@ -163,7 +163,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 1.338
+          "y": 1.336
         }
       ]
     },
@@ -200,11 +200,11 @@
         },
         {
           "x": "Hand Line",
-          "y": 8.948
+          "y": 8.951
         },
         {
           "x": "Long Line",
-          "y": 5.46
+          "y": 5.462
         },
         {
           "x": "Seine",
@@ -225,7 +225,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 5.739
+          "y": 5.74
         },
         {
           "x": "Hand Line",
@@ -304,7 +304,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 3.306
+          "y": 3.301
         }
       ]
     },
@@ -334,31 +334,31 @@
   "nutrients_per_catch": [
     {
       "nutrient_names": "Selenium",
-      "nut_rdi": 193.9008
+      "nut_rdi": 193.9519
     },
     {
       "nutrient_names": "Protein",
-      "nut_rdi": 48.7639
+      "nut_rdi": 48.7655
     },
     {
       "nutrient_names": "Zinc",
-      "nut_rdi": 31.1475
+      "nut_rdi": 31.1441
     },
     {
       "nutrient_names": "Calcium",
-      "nut_rdi": 14.2782
+      "nut_rdi": 14.2764
     },
     {
       "nutrient_names": "Vitamin A",
-      "nut_rdi": 13.282
+      "nut_rdi": 13.2815
     },
     {
       "nutrient_names": "Omega-3",
-      "nut_rdi": 8.6671
+      "nut_rdi": 8.667
     },
     {
       "nutrient_names": "Iron",
-      "nut_rdi": 5.7813
+      "nut_rdi": 5.7811
     }
   ],
   "nutrients_habitat": [
@@ -379,15 +379,15 @@
         },
         {
           "x": "Mangrove",
-          "y": 4.117
+          "y": 4.116
         },
         {
           "x": "Deep",
-          "y": 3.999
+          "y": 3.998
         },
         {
           "x": "Beach",
-          "y": 3.988
+          "y": 3.984
         },
         {
           "x": "FAD",
@@ -400,19 +400,19 @@
       "data": [
         {
           "x": "Seagrass",
-          "y": 3.506
+          "y": 3.505
         },
         {
           "x": "Reef",
-          "y": 3.009
+          "y": 3.004
         },
         {
           "x": "Beach",
-          "y": 2.865
+          "y": 2.82
         },
         {
           "x": "Mangrove",
-          "y": 2.656
+          "y": 2.649
         },
         {
           "x": "Traditional FAD",
@@ -420,7 +420,7 @@
         },
         {
           "x": "Deep",
-          "y": 2.164
+          "y": 2.159
         },
         {
           "x": "FAD",
@@ -433,23 +433,23 @@
       "data": [
         {
           "x": "Reef",
-          "y": 1.219
+          "y": 1.218
         },
         {
           "x": "Seagrass",
-          "y": 1.001
+          "y": 1
         },
         {
           "x": "Deep",
-          "y": 0.902
+          "y": 0.901
         },
         {
           "x": "Mangrove",
-          "y": 0.731
+          "y": 0.729
         },
         {
           "x": "Beach",
-          "y": 0.716
+          "y": 0.702
         },
         {
           "x": "FAD",
@@ -474,23 +474,23 @@
         },
         {
           "x": "Deep",
-          "y": 1.541
+          "y": 1.539
         },
         {
           "x": "Beach",
-          "y": 1.525
+          "y": 1.51
         },
         {
           "x": "Reef",
-          "y": 1.055
+          "y": 1.053
         },
         {
           "x": "Seagrass",
-          "y": 0.458
+          "y": 0.457
         },
         {
           "x": "Mangrove",
-          "y": 0.451
+          "y": 0.448
         }
       ]
     },
@@ -503,7 +503,7 @@
         },
         {
           "x": "Beach",
-          "y": 0.887
+          "y": 0.885
         },
         {
           "x": "FAD",
@@ -519,7 +519,7 @@
         },
         {
           "x": "Mangrove",
-          "y": 0.477
+          "y": 0.476
         },
         {
           "x": "Seagrass",
@@ -544,7 +544,7 @@
         },
         {
           "x": "Beach",
-          "y": 0.544
+          "y": 0.543
         },
         {
           "x": "Reef",
@@ -596,19 +596,19 @@
       "municipality": "Atauro",
       "catch_preservation": "Box",
       "count": 40,
-      "perc": 0.3274
+      "perc": 0.327
     },
     {
       "municipality": "Atauro",
       "catch_preservation": "Ice box",
-      "count": 7829,
-      "perc": 64.0881
+      "count": 7840,
+      "perc": 64.0994
     },
     {
       "municipality": "Atauro",
       "catch_preservation": "Open",
       "count": 2254,
-      "perc": 18.4512
+      "perc": 18.4286
     },
     {
       "municipality": "Atauro",
@@ -619,8 +619,8 @@
     {
       "municipality": "Atauro",
       "catch_preservation": "Shade",
-      "count": 2091,
-      "perc": 17.1169
+      "count": 2095,
+      "perc": 17.1286
     },
     {
       "municipality": "Baucau",
@@ -947,7 +947,7 @@
     {
       "municipality": "Atauro",
       "gear": "Gill Net",
-      "cpue": 1.9628
+      "cpue": 1.9627
     },
     {
       "municipality": "Atauro",
@@ -1012,7 +1012,7 @@
     {
       "municipality": "Bobonaro",
       "gear": "Cast Net",
-      "cpue": 0.2453
+      "cpue": 0.2547
     },
     {
       "municipality": "Bobonaro",
