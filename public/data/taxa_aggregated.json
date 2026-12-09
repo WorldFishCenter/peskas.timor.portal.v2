@@ -6,9 +6,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "BEN",
       "landing_weight": 0.0052,
-      "n_landings_per_boat": 11.0089,
+      "n_landings_per_boat": 11.0087,
       "revenue": 0,
-      "catch": 722.0189,
+      "catch": 721.9542,
       "n_boats": 3796,
       "month": "January 2018",
       "year": "2018"
@@ -17,7 +17,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "CGX",
       "landing_weight": 0.8865,
-      "n_landings_per_boat": 12.238,
+      "n_landings_per_boat": 12.2378,
       "revenue": 0,
       "catch": 18404.0292,
       "n_boats": 3796,
@@ -28,9 +28,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "CJX",
       "landing_weight": 0.1712,
-      "n_landings_per_boat": 13.1429,
+      "n_landings_per_boat": 13.1427,
       "revenue": 0,
-      "catch": 19250.0954,
+      "catch": 19247.738,
       "n_boats": 3796,
       "month": "January 2018",
       "year": "2018"
@@ -39,7 +39,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "CLP",
       "landing_weight": 1.7105,
-      "n_landings_per_boat": 12.238,
+      "n_landings_per_boat": 12.2378,
       "revenue": 0,
       "catch": 113880.4688,
       "n_boats": 3796,
@@ -50,7 +50,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "EMP",
       "landing_weight": 0.0678,
-      "n_landings_per_boat": 13.1429,
+      "n_landings_per_boat": 13.1427,
       "revenue": 0,
       "catch": 5434.9155,
       "n_boats": 3796,
@@ -61,7 +61,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "FLY",
       "landing_weight": 0.3469,
-      "n_landings_per_boat": 12.5927,
+      "n_landings_per_boat": 12.5925,
       "revenue": 0,
       "catch": 30647.4773,
       "n_boats": 3796,
@@ -72,7 +72,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "GPX",
       "landing_weight": 0.0416,
-      "n_landings_per_boat": 12.238,
+      "n_landings_per_boat": 12.2378,
       "revenue": 0,
       "catch": 1203.7484,
       "n_boats": 3796,
@@ -83,9 +83,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "GZP",
       "landing_weight": 0.2175,
-      "n_landings_per_boat": 12.5927,
+      "n_landings_per_boat": 12.5925,
       "revenue": 0,
-      "catch": 16094.2573,
+      "catch": 16093.5105,
       "n_boats": 3796,
       "month": "January 2018",
       "year": "2018"
@@ -94,7 +94,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "LWX",
       "landing_weight": 0.0878,
-      "n_landings_per_boat": 10.7965,
+      "n_landings_per_boat": 10.7962,
       "revenue": 0,
       "catch": 1715.9426,
       "n_boats": 3796,
@@ -116,9 +116,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "MZZ",
       "landing_weight": 0.4283,
-      "n_landings_per_boat": 12.238,
+      "n_landings_per_boat": 12.2378,
       "revenue": 0,
-      "catch": 43798.5694,
+      "catch": 43794.8391,
       "n_boats": 3796,
       "month": "January 2018",
       "year": "2018"
@@ -127,9 +127,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "PWT",
       "landing_weight": 0.025,
-      "n_landings_per_boat": 11.2761,
+      "n_landings_per_boat": 11.2759,
       "revenue": 0,
-      "catch": 1106.4151,
+      "catch": 1106.3583,
       "n_boats": 3796,
       "month": "January 2018",
       "year": "2018"
@@ -138,7 +138,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "RAX",
       "landing_weight": 0.1242,
-      "n_landings_per_boat": 12.706,
+      "n_landings_per_boat": 12.7058,
       "revenue": 0,
       "catch": 34813.7983,
       "n_boats": 3796,
@@ -149,7 +149,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "SDX",
       "landing_weight": 0.4944,
-      "n_landings_per_boat": 12.238,
+      "n_landings_per_boat": 12.2378,
       "revenue": 0,
       "catch": 23072.1501,
       "n_boats": 3796,
@@ -160,9 +160,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "SNA",
       "landing_weight": 0.624,
-      "n_landings_per_boat": 12.238,
+      "n_landings_per_boat": 12.2378,
       "revenue": 0,
-      "catch": 18298.1632,
+      "catch": 18298.0678,
       "n_boats": 3796,
       "month": "January 2018",
       "year": "2018"
@@ -171,7 +171,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "TUN",
       "landing_weight": 0.5191,
-      "n_landings_per_boat": 12.238,
+      "n_landings_per_boat": 12.2378,
       "revenue": 0,
       "catch": 20462.0454,
       "n_boats": 3796,
@@ -184,7 +184,7 @@
       "landing_weight": 0.0088,
       "n_landings_per_boat": 10.4284,
       "revenue": 0,
-      "catch": 7076.4018,
+      "catch": 7076.3882,
       "n_boats": 3796,
       "month": "February 2018",
       "year": "2018"
@@ -195,7 +195,7 @@
       "landing_weight": 1.4587,
       "n_landings_per_boat": 11.7384,
       "revenue": 0,
-      "catch": 33144.7182,
+      "catch": 33144.7178,
       "n_boats": 3796,
       "month": "February 2018",
       "year": "2018"
@@ -204,9 +204,9 @@
       "date_bin_start": "2018-02-01",
       "grouped_taxa": "CJX",
       "landing_weight": 0.1022,
-      "n_landings_per_boat": 12.8089,
+      "n_landings_per_boat": 12.8088,
       "revenue": 0,
-      "catch": 7645.636,
+      "catch": 7645.625,
       "n_boats": 3796,
       "month": "February 2018",
       "year": "2018"
@@ -226,7 +226,7 @@
       "date_bin_start": "2018-02-01",
       "grouped_taxa": "EMP",
       "landing_weight": 0.0632,
-      "n_landings_per_boat": 12.8089,
+      "n_landings_per_boat": 12.8088,
       "revenue": 0,
       "catch": 1928.3781,
       "n_boats": 3796,
@@ -250,7 +250,7 @@
       "landing_weight": 0.0684,
       "n_landings_per_boat": 11.7384,
       "revenue": 0,
-      "catch": 2245.6299,
+      "catch": 2245.6296,
       "n_boats": 3796,
       "month": "February 2018",
       "year": "2018"
@@ -270,9 +270,9 @@
       "date_bin_start": "2018-02-01",
       "grouped_taxa": "LWX",
       "landing_weight": 0.1317,
-      "n_landings_per_boat": 10.4822,
+      "n_landings_per_boat": 10.4821,
       "revenue": 0,
-      "catch": 2176.053,
+      "catch": 2176.0528,
       "n_boats": 3796,
       "month": "February 2018",
       "year": "2018"
@@ -294,7 +294,7 @@
       "landing_weight": 0.4772,
       "n_landings_per_boat": 11.7384,
       "revenue": 0,
-      "catch": 41576.871,
+      "catch": 41576.8164,
       "n_boats": 3796,
       "month": "February 2018",
       "year": "2018"
@@ -303,9 +303,9 @@
       "date_bin_start": "2018-02-01",
       "grouped_taxa": "PWT",
       "landing_weight": 0.0338,
-      "n_landings_per_boat": 10.8905,
+      "n_landings_per_boat": 10.8904,
       "revenue": 0,
-      "catch": 3218.4779,
+      "catch": 3218.4735,
       "n_boats": 3796,
       "month": "February 2018",
       "year": "2018"
@@ -314,9 +314,9 @@
       "date_bin_start": "2018-02-01",
       "grouped_taxa": "RAX",
       "landing_weight": 0.1339,
-      "n_landings_per_boat": 12.1725,
+      "n_landings_per_boat": 12.1724,
       "revenue": 0,
-      "catch": 4954.0863,
+      "catch": 4954.0846,
       "n_boats": 3796,
       "month": "February 2018",
       "year": "2018"
@@ -327,7 +327,7 @@
       "landing_weight": 0.4796,
       "n_landings_per_boat": 11.7384,
       "revenue": 0,
-      "catch": 19694.7397,
+      "catch": 19694.7379,
       "n_boats": 3796,
       "month": "February 2018",
       "year": "2018"
@@ -338,7 +338,7 @@
       "landing_weight": 0.6343,
       "n_landings_per_boat": 11.7384,
       "revenue": 0,
-      "catch": 14309.0765,
+      "catch": 14309.0737,
       "n_boats": 3796,
       "month": "February 2018",
       "year": "2018"
@@ -360,7 +360,7 @@
       "landing_weight": 0.0061,
       "n_landings_per_boat": 12.076,
       "revenue": 0,
-      "catch": 353.1631,
+      "catch": 353.1627,
       "n_boats": 3796,
       "month": "March 2018",
       "year": "2018"
@@ -382,7 +382,7 @@
       "landing_weight": 0.1087,
       "n_landings_per_boat": 14.2135,
       "revenue": 0,
-      "catch": 5108.7852,
+      "catch": 5108.7168,
       "n_boats": 3796,
       "month": "March 2018",
       "year": "2018"
@@ -404,7 +404,7 @@
       "landing_weight": 0.0614,
       "n_landings_per_boat": 14.2135,
       "revenue": 0,
-      "catch": 3696.7621,
+      "catch": 3696.6774,
       "n_boats": 3796,
       "month": "March 2018",
       "year": "2018"
@@ -426,7 +426,7 @@
       "landing_weight": 0.041,
       "n_landings_per_boat": 12.8533,
       "revenue": 0,
-      "catch": 1473.8112,
+      "catch": 1473.7916,
       "n_boats": 3796,
       "month": "March 2018",
       "year": "2018"
@@ -470,7 +470,7 @@
       "landing_weight": 0.4999,
       "n_landings_per_boat": 12.8533,
       "revenue": 0,
-      "catch": 64894.1229,
+      "catch": 64891.6399,
       "n_boats": 3796,
       "month": "March 2018",
       "year": "2018"
@@ -503,7 +503,7 @@
       "landing_weight": 0.5274,
       "n_landings_per_boat": 12.8533,
       "revenue": 0,
-      "catch": 34214.0969,
+      "catch": 34213.2113,
       "n_boats": 3796,
       "month": "March 2018",
       "year": "2018"
@@ -536,7 +536,7 @@
       "landing_weight": 0.008,
       "n_landings_per_boat": 10.9522,
       "revenue": 0,
-      "catch": 532.2511,
+      "catch": 532.2424,
       "n_boats": 3796,
       "month": "April 2018",
       "year": "2018"
@@ -558,7 +558,7 @@
       "landing_weight": 0.094,
       "n_landings_per_boat": 12.5429,
       "revenue": 0,
-      "catch": 5554.0625,
+      "catch": 5551.9564,
       "n_boats": 3796,
       "month": "April 2018",
       "year": "2018"
@@ -580,7 +580,7 @@
       "landing_weight": 0.0599,
       "n_landings_per_boat": 12.5429,
       "revenue": 0,
-      "catch": 9689.1309,
+      "catch": 9689.0887,
       "n_boats": 3796,
       "month": "April 2018",
       "year": "2018"
@@ -646,7 +646,7 @@
       "landing_weight": 0.466,
       "n_landings_per_boat": 11.2062,
       "revenue": 0,
-      "catch": 32424.6075,
+      "catch": 32415.2158,
       "n_boats": 3796,
       "month": "April 2018",
       "year": "2018"
@@ -657,7 +657,7 @@
       "landing_weight": 0.0172,
       "n_landings_per_boat": 11.7058,
       "revenue": 0,
-      "catch": 1763.6549,
+      "catch": 1762.8791,
       "n_boats": 3796,
       "month": "April 2018",
       "year": "2018"
@@ -679,7 +679,7 @@
       "landing_weight": 0.6314,
       "n_landings_per_boat": 11.2062,
       "revenue": 0,
-      "catch": 22926.6485,
+      "catch": 22926.5493,
       "n_boats": 3796,
       "month": "April 2018",
       "year": "2018"
@@ -734,7 +734,7 @@
       "landing_weight": 0.093,
       "n_landings_per_boat": 11.2586,
       "revenue": 0,
-      "catch": 11228.0476,
+      "catch": 11225.2621,
       "n_boats": 3796,
       "month": "May 2018",
       "year": "2018"
@@ -756,7 +756,7 @@
       "landing_weight": 0.0498,
       "n_landings_per_boat": 11.2586,
       "revenue": 0,
-      "catch": 5609.3382,
+      "catch": 5609.3177,
       "n_boats": 3796,
       "month": "May 2018",
       "year": "2018"
@@ -822,7 +822,7 @@
       "landing_weight": 0.4886,
       "n_landings_per_boat": 10.1942,
       "revenue": 0,
-      "catch": 47949.1299,
+      "catch": 47946.2011,
       "n_boats": 3796,
       "month": "May 2018",
       "year": "2018"
@@ -833,7 +833,7 @@
       "landing_weight": 0.0197,
       "n_landings_per_boat": 11.0375,
       "revenue": 0,
-      "catch": 1121.0828,
+      "catch": 1120.9664,
       "n_boats": 3796,
       "month": "May 2018",
       "year": "2018"
@@ -844,7 +844,7 @@
       "landing_weight": 0.2097,
       "n_landings_per_boat": 10.5946,
       "revenue": 0,
-      "catch": 7199.8499,
+      "catch": 7199.8221,
       "n_boats": 3796,
       "month": "May 2018",
       "year": "2018"
@@ -855,7 +855,7 @@
       "landing_weight": 0.8229,
       "n_landings_per_boat": 10.1942,
       "revenue": 0,
-      "catch": 16299.5598,
+      "catch": 16298.9104,
       "n_boats": 3796,
       "month": "May 2018",
       "year": "2018"
@@ -866,7 +866,7 @@
       "landing_weight": 0.5631,
       "n_landings_per_boat": 10.1942,
       "revenue": 0,
-      "catch": 6628.4358,
+      "catch": 6628.4296,
       "n_boats": 3796,
       "month": "May 2018",
       "year": "2018"
@@ -12680,7 +12680,7 @@
       "landing_weight": 0.122,
       "n_landings_per_boat": 10.7872,
       "revenue": 0,
-      "catch": 3921.1222,
+      "catch": 3921.1663,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12691,7 +12691,7 @@
       "landing_weight": 1.5497,
       "n_landings_per_boat": 12.316,
       "revenue": 0,
-      "catch": 56711.3541,
+      "catch": 56711.3633,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12702,7 +12702,7 @@
       "landing_weight": 0.5161,
       "n_landings_per_boat": 13.1322,
       "revenue": 0,
-      "catch": 16241.0439,
+      "catch": 16241.3273,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12724,7 +12724,7 @@
       "landing_weight": 0.3192,
       "n_landings_per_boat": 13.1322,
       "revenue": 0,
-      "catch": 10894.0066,
+      "catch": 10894.2418,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12746,7 +12746,7 @@
       "landing_weight": 0.1217,
       "n_landings_per_boat": 12.316,
       "revenue": 0,
-      "catch": 4489.8379,
+      "catch": 4489.9042,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12757,7 +12757,7 @@
       "landing_weight": 2.171,
       "n_landings_per_boat": 12.7473,
       "revenue": 0,
-      "catch": 96224.7801,
+      "catch": 96224.7918,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12766,9 +12766,9 @@
       "date_bin_start": "2024-01-01",
       "grouped_taxa": "LWX",
       "landing_weight": 0.2742,
-      "n_landings_per_boat": 10.989,
+      "n_landings_per_boat": 10.9891,
       "revenue": 0,
-      "catch": 5116.9939,
+      "catch": 5117.0227,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12790,7 +12790,7 @@
       "landing_weight": 0.8221,
       "n_landings_per_boat": 12.316,
       "revenue": 0,
-      "catch": 27013.5782,
+      "catch": 27013.836,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12801,7 +12801,7 @@
       "landing_weight": 0.1469,
       "n_landings_per_boat": 11.1087,
       "revenue": 0,
-      "catch": 4722.6304,
+      "catch": 4722.7094,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12810,7 +12810,7 @@
       "date_bin_start": "2024-01-01",
       "grouped_taxa": "RAX",
       "landing_weight": 0.2321,
-      "n_landings_per_boat": 12.6267,
+      "n_landings_per_boat": 12.6268,
       "revenue": 0,
       "catch": 7075.5829,
       "n_boats": 3796,
@@ -12823,7 +12823,7 @@
       "landing_weight": 0.6008,
       "n_landings_per_boat": 12.316,
       "revenue": 0,
-      "catch": 23342.8923,
+      "catch": 23342.9135,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12834,7 +12834,7 @@
       "landing_weight": 0.8944,
       "n_landings_per_boat": 12.316,
       "revenue": 0,
-      "catch": 22257.8959,
+      "catch": 22257.8996,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12845,7 +12845,7 @@
       "landing_weight": 1.0146,
       "n_landings_per_boat": 12.316,
       "revenue": 0,
-      "catch": 56249.3741,
+      "catch": 56249.427,
       "n_boats": 3796,
       "month": "January 2024",
       "year": "2024"
@@ -12856,7 +12856,7 @@
       "landing_weight": 0.6642,
       "n_landings_per_boat": 9.5039,
       "revenue": 0,
-      "catch": 21340.6518,
+      "catch": 21340.6534,
       "n_boats": 3796,
       "month": "February 2024",
       "year": "2024"
@@ -12867,7 +12867,7 @@
       "landing_weight": 1.2226,
       "n_landings_per_boat": 10.6228,
       "revenue": 0,
-      "catch": 30283.3928,
+      "catch": 30283.3929,
       "n_boats": 3796,
       "month": "February 2024",
       "year": "2024"
@@ -12878,7 +12878,7 @@
       "landing_weight": 0.4642,
       "n_landings_per_boat": 11.3821,
       "revenue": 0,
-      "catch": 13756.8052,
+      "catch": 13756.806,
       "n_boats": 3796,
       "month": "February 2024",
       "year": "2024"
@@ -12900,7 +12900,7 @@
       "landing_weight": 0.2182,
       "n_landings_per_boat": 11.3821,
       "revenue": 0,
-      "catch": 6492.8586,
+      "catch": 6492.859,
       "n_boats": 3796,
       "month": "February 2024",
       "year": "2024"
@@ -12922,7 +12922,7 @@
       "landing_weight": 0.1525,
       "n_landings_per_boat": 10.6228,
       "revenue": 0,
-      "catch": 5072.2804,
+      "catch": 5072.2806,
       "n_boats": 3796,
       "month": "February 2024",
       "year": "2024"
@@ -12933,7 +12933,7 @@
       "landing_weight": 1.305,
       "n_landings_per_boat": 11.1536,
       "revenue": 0,
-      "catch": 46187.1354,
+      "catch": 46187.1362,
       "n_boats": 3796,
       "month": "February 2024",
       "year": "2024"
@@ -12944,7 +12944,7 @@
       "landing_weight": 0.5252,
       "n_landings_per_boat": 9.1271,
       "revenue": 0,
-      "catch": 10359.0651,
+      "catch": 10359.0655,
       "n_boats": 3796,
       "month": "February 2024",
       "year": "2024"
@@ -12966,7 +12966,7 @@
       "landing_weight": 0.7154,
       "n_landings_per_boat": 10.6228,
       "revenue": 0,
-      "catch": 24110.2246,
+      "catch": 24110.225,
       "n_boats": 3796,
       "month": "February 2024",
       "year": "2024"
@@ -12977,7 +12977,7 @@
       "landing_weight": 0.0704,
       "n_landings_per_boat": 9.9759,
       "revenue": 0,
-      "catch": 2049.4151,
+      "catch": 2049.4152,
       "n_boats": 3796,
       "month": "February 2024",
       "year": "2024"
@@ -13021,7 +13021,7 @@
       "landing_weight": 0.6253,
       "n_landings_per_boat": 10.6228,
       "revenue": 0,
-      "catch": 24984.8284,
+      "catch": 24984.8285,
       "n_boats": 3796,
       "month": "February 2024",
       "year": "2024"
@@ -13032,7 +13032,7 @@
       "landing_weight": 0.8995,
       "n_landings_per_boat": 11.8337,
       "revenue": 0,
-      "catch": 27752.3065,
+      "catch": 27752.2022,
       "n_boats": 3796,
       "month": "March 2024",
       "year": "2024"
@@ -13054,7 +13054,7 @@
       "landing_weight": 0.4014,
       "n_landings_per_boat": 13.9677,
       "revenue": 0,
-      "catch": 12198.8592,
+      "catch": 12198.8266,
       "n_boats": 3796,
       "month": "March 2024",
       "year": "2024"
@@ -13076,7 +13076,7 @@
       "landing_weight": 0.1622,
       "n_landings_per_boat": 13.9677,
       "revenue": 0,
-      "catch": 6021.7108,
+      "catch": 6021.6987,
       "n_boats": 3796,
       "month": "March 2024",
       "year": "2024"
@@ -13098,7 +13098,7 @@
       "landing_weight": 0.1777,
       "n_landings_per_boat": 12.6326,
       "revenue": 0,
-      "catch": 5605.9186,
+      "catch": 5605.9075,
       "n_boats": 3796,
       "month": "March 2024",
       "year": "2024"
@@ -13109,7 +13109,7 @@
       "landing_weight": 1.5196,
       "n_landings_per_boat": 13.3095,
       "revenue": 0,
-      "catch": 69942.0213,
+      "catch": 69942.0042,
       "n_boats": 3796,
       "month": "March 2024",
       "year": "2024"
@@ -13120,7 +13120,7 @@
       "landing_weight": 0.3776,
       "n_landings_per_boat": 11.3223,
       "revenue": 0,
-      "catch": 6962.8026,
+      "catch": 6962.7904,
       "n_boats": 3796,
       "month": "March 2024",
       "year": "2024"
@@ -13142,7 +13142,7 @@
       "landing_weight": 0.6556,
       "n_landings_per_boat": 12.6326,
       "revenue": 0,
-      "catch": 21779.8646,
+      "catch": 21779.8577,
       "n_boats": 3796,
       "month": "March 2024",
       "year": "2024"
@@ -13153,7 +13153,7 @@
       "landing_weight": 0.0748,
       "n_landings_per_boat": 12.4983,
       "revenue": 0,
-      "catch": 2205.0906,
+      "catch": 2205.0893,
       "n_boats": 3796,
       "month": "March 2024",
       "year": "2024"
@@ -13175,7 +13175,7 @@
       "landing_weight": 1.0472,
       "n_landings_per_boat": 12.6326,
       "revenue": 0,
-      "catch": 37214.3166,
+      "catch": 37214.3025,
       "n_boats": 3796,
       "month": "March 2024",
       "year": "2024"
@@ -13197,7 +13197,7 @@
       "landing_weight": 1.1764,
       "n_landings_per_boat": 12.6326,
       "revenue": 0,
-      "catch": 70400.0112,
+      "catch": 70400,
       "n_boats": 3796,
       "month": "March 2024",
       "year": "2024"
@@ -13208,7 +13208,7 @@
       "landing_weight": 0.0967,
       "n_landings_per_boat": 12.205,
       "revenue": 0,
-      "catch": 4115.8847,
+      "catch": 4115.9107,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13219,7 +13219,7 @@
       "landing_weight": 1.238,
       "n_landings_per_boat": 13.1888,
       "revenue": 0,
-      "catch": 34190.8276,
+      "catch": 34190.8299,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13230,7 +13230,7 @@
       "landing_weight": 0.9992,
       "n_landings_per_boat": 14.1812,
       "revenue": 0,
-      "catch": 36789.2153,
+      "catch": 36789.3278,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13252,7 +13252,7 @@
       "landing_weight": 0.1712,
       "n_landings_per_boat": 14.1812,
       "revenue": 0,
-      "catch": 4844.4656,
+      "catch": 4844.4934,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13274,7 +13274,7 @@
       "landing_weight": 0.1722,
       "n_landings_per_boat": 13.1888,
       "revenue": 0,
-      "catch": 8600.347,
+      "catch": 8600.3663,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13285,7 +13285,7 @@
       "landing_weight": 0.8114,
       "n_landings_per_boat": 13.886,
       "revenue": 0,
-      "catch": 71588.2413,
+      "catch": 71588.2458,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13296,7 +13296,7 @@
       "landing_weight": 0.4439,
       "n_landings_per_boat": 10.5431,
       "revenue": 0,
-      "catch": 9075.3081,
+      "catch": 9075.3406,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13318,7 +13318,7 @@
       "landing_weight": 0.7253,
       "n_landings_per_boat": 13.1888,
       "revenue": 0,
-      "catch": 31185.2608,
+      "catch": 31185.3092,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13329,7 +13329,7 @@
       "landing_weight": 0.2977,
       "n_landings_per_boat": 12.8736,
       "revenue": 0,
-      "catch": 8802.7889,
+      "catch": 8802.8046,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13351,7 +13351,7 @@
       "landing_weight": 0.5406,
       "n_landings_per_boat": 13.1888,
       "revenue": 0,
-      "catch": 14290.6927,
+      "catch": 14290.7276,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13362,7 +13362,7 @@
       "landing_weight": 0.5876,
       "n_landings_per_boat": 13.1888,
       "revenue": 0,
-      "catch": 17986.8698,
+      "catch": 17986.874,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13373,7 +13373,7 @@
       "landing_weight": 2.6243,
       "n_landings_per_boat": 13.1888,
       "revenue": 0,
-      "catch": 146150.5889,
+      "catch": 146150.6287,
       "n_boats": 3796,
       "month": "April 2024",
       "year": "2024"
@@ -13395,7 +13395,7 @@
       "landing_weight": 0.9456,
       "n_landings_per_boat": 10.0168,
       "revenue": 0,
-      "catch": 41272.8813,
+      "catch": 41272.8827,
       "n_boats": 3796,
       "month": "May 2024",
       "year": "2024"
@@ -13406,7 +13406,7 @@
       "landing_weight": 0.6273,
       "n_landings_per_boat": 10.713,
       "revenue": 0,
-      "catch": 21372.9812,
+      "catch": 21373.2029,
       "n_boats": 3796,
       "month": "May 2024",
       "year": "2024"
@@ -13428,7 +13428,7 @@
       "landing_weight": 0.1181,
       "n_landings_per_boat": 10.713,
       "revenue": 0,
-      "catch": 4209.408,
+      "catch": 4209.465,
       "n_boats": 3796,
       "month": "May 2024",
       "year": "2024"
@@ -13437,7 +13437,7 @@
       "date_bin_start": "2024-05-01",
       "grouped_taxa": "FLY",
       "landing_weight": 0.3273,
-      "n_landings_per_boat": 10.6047,
+      "n_landings_per_boat": 10.6048,
       "revenue": 0,
       "catch": 27329.3209,
       "n_boats": 3796,
@@ -13450,7 +13450,7 @@
       "landing_weight": 0.1336,
       "n_landings_per_boat": 10.0168,
       "revenue": 0,
-      "catch": 5960.1532,
+      "catch": 5960.1774,
       "n_boats": 3796,
       "month": "May 2024",
       "year": "2024"
@@ -13459,9 +13459,9 @@
       "date_bin_start": "2024-05-01",
       "grouped_taxa": "GZP",
       "landing_weight": 0.3068,
-      "n_landings_per_boat": 10.6047,
+      "n_landings_per_boat": 10.6048,
       "revenue": 0,
-      "catch": 15357.1884,
+      "catch": 15357.1888,
       "n_boats": 3796,
       "month": "May 2024",
       "year": "2024"
@@ -13470,9 +13470,9 @@
       "date_bin_start": "2024-05-01",
       "grouped_taxa": "LWX",
       "landing_weight": 0.1085,
-      "n_landings_per_boat": 9.0896,
+      "n_landings_per_boat": 9.0897,
       "revenue": 0,
-      "catch": 2363.3458,
+      "catch": 2363.38,
       "n_boats": 3796,
       "month": "May 2024",
       "year": "2024"
@@ -13494,7 +13494,7 @@
       "landing_weight": 0.7532,
       "n_landings_per_boat": 10.0168,
       "revenue": 0,
-      "catch": 22698.7595,
+      "catch": 22698.8667,
       "n_boats": 3796,
       "month": "May 2024",
       "year": "2024"
@@ -13505,7 +13505,7 @@
       "landing_weight": 0.3381,
       "n_landings_per_boat": 10.007,
       "revenue": 0,
-      "catch": 7321.137,
+      "catch": 7321.1824,
       "n_boats": 3796,
       "month": "May 2024",
       "year": "2024"
@@ -13538,7 +13538,7 @@
       "landing_weight": 0.4861,
       "n_landings_per_boat": 10.0168,
       "revenue": 0,
-      "catch": 8107.2134,
+      "catch": 8107.2171,
       "n_boats": 3796,
       "month": "May 2024",
       "year": "2024"
@@ -13549,7 +13549,7 @@
       "landing_weight": 0.6477,
       "n_landings_per_boat": 10.0168,
       "revenue": 0,
-      "catch": 27597.5767,
+      "catch": 27597.654,
       "n_boats": 3796,
       "month": "May 2024",
       "year": "2024"
@@ -13571,7 +13571,7 @@
       "landing_weight": 0.733,
       "n_landings_per_boat": 10.8174,
       "revenue": 0,
-      "catch": 17560.5089,
+      "catch": 17560.5122,
       "n_boats": 3796,
       "month": "June 2024",
       "year": "2024"
@@ -13582,7 +13582,7 @@
       "landing_weight": 0.6248,
       "n_landings_per_boat": 12.2252,
       "revenue": 0,
-      "catch": 22073.04,
+      "catch": 22073.2247,
       "n_boats": 3796,
       "month": "June 2024",
       "year": "2024"
@@ -13604,7 +13604,7 @@
       "landing_weight": 0.1804,
       "n_landings_per_boat": 12.2252,
       "revenue": 0,
-      "catch": 6169.3591,
+      "catch": 6169.4189,
       "n_boats": 3796,
       "month": "June 2024",
       "year": "2024"
@@ -13626,7 +13626,7 @@
       "landing_weight": 0.588,
       "n_landings_per_boat": 10.8174,
       "revenue": 0,
-      "catch": 18432.9996,
+      "catch": 18433.0035,
       "n_boats": 3796,
       "month": "June 2024",
       "year": "2024"
@@ -13648,7 +13648,7 @@
       "landing_weight": 0.5426,
       "n_landings_per_boat": 12.0148,
       "revenue": 0,
-      "catch": 9975.4264,
+      "catch": 9975.4274,
       "n_boats": 3796,
       "month": "June 2024",
       "year": "2024"
@@ -13670,7 +13670,7 @@
       "landing_weight": 0.4287,
       "n_landings_per_boat": 10.8174,
       "revenue": 0,
-      "catch": 19545.9811,
+      "catch": 19546.0282,
       "n_boats": 3796,
       "month": "June 2024",
       "year": "2024"
@@ -13681,7 +13681,7 @@
       "landing_weight": 0.2944,
       "n_landings_per_boat": 10.8672,
       "revenue": 0,
-      "catch": 10810.7069,
+      "catch": 10810.7387,
       "n_boats": 3796,
       "month": "June 2024",
       "year": "2024"
@@ -13714,7 +13714,7 @@
       "landing_weight": 0.8843,
       "n_landings_per_boat": 10.8174,
       "revenue": 0,
-      "catch": 22058.77,
+      "catch": 22058.7735,
       "n_boats": 3796,
       "month": "June 2024",
       "year": "2024"
@@ -13725,7 +13725,7 @@
       "landing_weight": 6.1836,
       "n_landings_per_boat": 10.8174,
       "revenue": 0,
-      "catch": 350687.3674,
+      "catch": 350687.4527,
       "n_boats": 3796,
       "month": "June 2024",
       "year": "2024"
@@ -13747,7 +13747,7 @@
       "landing_weight": 1.5206,
       "n_landings_per_boat": 10.2429,
       "revenue": 0,
-      "catch": 29602.1124,
+      "catch": 29602.1126,
       "n_boats": 3796,
       "month": "July 2024",
       "year": "2024"
@@ -13758,7 +13758,7 @@
       "landing_weight": 0.7963,
       "n_landings_per_boat": 11.5045,
       "revenue": 0,
-      "catch": 25456.5953,
+      "catch": 25456.6322,
       "n_boats": 3796,
       "month": "July 2024",
       "year": "2024"
@@ -13780,7 +13780,7 @@
       "landing_weight": 0.2499,
       "n_landings_per_boat": 11.5045,
       "revenue": 0,
-      "catch": 7928.0119,
+      "catch": 7928.0242,
       "n_boats": 3796,
       "month": "July 2024",
       "year": "2024"
@@ -13789,7 +13789,7 @@
       "date_bin_start": "2024-07-01",
       "grouped_taxa": "FLY",
       "landing_weight": 0.4993,
-      "n_landings_per_boat": 10.8315,
+      "n_landings_per_boat": 10.8316,
       "revenue": 0,
       "catch": 30616.9298,
       "n_boats": 3796,
@@ -13802,7 +13802,7 @@
       "landing_weight": 0.0547,
       "n_landings_per_boat": 10.2429,
       "revenue": 0,
-      "catch": 1158.0983,
+      "catch": 1158.0985,
       "n_boats": 3796,
       "month": "July 2024",
       "year": "2024"
@@ -13811,7 +13811,7 @@
       "date_bin_start": "2024-07-01",
       "grouped_taxa": "GZP",
       "landing_weight": 1.8945,
-      "n_landings_per_boat": 10.8315,
+      "n_landings_per_boat": 10.8316,
       "revenue": 0,
       "catch": 78074.9969,
       "n_boats": 3796,
@@ -13824,7 +13824,7 @@
       "landing_weight": 0.1592,
       "n_landings_per_boat": 11.5051,
       "revenue": 0,
-      "catch": 2394.6605,
+      "catch": 2394.6613,
       "n_boats": 3796,
       "month": "July 2024",
       "year": "2024"
@@ -13846,7 +13846,7 @@
       "landing_weight": 0.6863,
       "n_landings_per_boat": 10.2429,
       "revenue": 0,
-      "catch": 18998.6041,
+      "catch": 18998.6195,
       "n_boats": 3796,
       "month": "July 2024",
       "year": "2024"
@@ -13857,7 +13857,7 @@
       "landing_weight": 0.1313,
       "n_landings_per_boat": 10.2573,
       "revenue": 0,
-      "catch": 4435.7913,
+      "catch": 4435.7973,
       "n_boats": 3796,
       "month": "July 2024",
       "year": "2024"
@@ -13879,7 +13879,7 @@
       "landing_weight": 0.9702,
       "n_landings_per_boat": 10.2429,
       "revenue": 0,
-      "catch": 19253.3791,
+      "catch": 19253.3862,
       "n_boats": 3796,
       "month": "July 2024",
       "year": "2024"
@@ -13890,7 +13890,7 @@
       "landing_weight": 0.4082,
       "n_landings_per_boat": 10.2429,
       "revenue": 0,
-      "catch": 4885.609,
+      "catch": 4885.6094,
       "n_boats": 3796,
       "month": "July 2024",
       "year": "2024"
@@ -13901,7 +13901,7 @@
       "landing_weight": 2.5924,
       "n_landings_per_boat": 10.2429,
       "revenue": 0,
-      "catch": 128715.5741,
+      "catch": 128715.5796,
       "n_boats": 3796,
       "month": "July 2024",
       "year": "2024"
@@ -13923,7 +13923,7 @@
       "landing_weight": 1.6363,
       "n_landings_per_boat": 9.6216,
       "revenue": 0,
-      "catch": 29782.3364,
+      "catch": 29782.3388,
       "n_boats": 3796,
       "month": "August 2024",
       "year": "2024"
@@ -13934,7 +13934,7 @@
       "landing_weight": 0.4778,
       "n_landings_per_boat": 10.7335,
       "revenue": 0,
-      "catch": 14356.19,
+      "catch": 14356.2896,
       "n_boats": 3796,
       "month": "August 2024",
       "year": "2024"
@@ -13945,7 +13945,7 @@
       "landing_weight": 1.5582,
       "n_landings_per_boat": 9.6216,
       "revenue": 0,
-      "catch": 50215.5846,
+      "catch": 50215.5847,
       "n_boats": 3796,
       "month": "August 2024",
       "year": "2024"
@@ -13956,7 +13956,7 @@
       "landing_weight": 0.196,
       "n_landings_per_boat": 10.7335,
       "revenue": 0,
-      "catch": 5629.048,
+      "catch": 5629.0875,
       "n_boats": 3796,
       "month": "August 2024",
       "year": "2024"
@@ -13978,7 +13978,7 @@
       "landing_weight": 0.2364,
       "n_landings_per_boat": 9.6216,
       "revenue": 0,
-      "catch": 1958.7096,
+      "catch": 1958.7106,
       "n_boats": 3796,
       "month": "August 2024",
       "year": "2024"
@@ -14000,7 +14000,7 @@
       "landing_weight": 0.1173,
       "n_landings_per_boat": 9.1692,
       "revenue": 0,
-      "catch": 1491.2328,
+      "catch": 1491.2343,
       "n_boats": 3796,
       "month": "August 2024",
       "year": "2024"
@@ -14022,7 +14022,7 @@
       "landing_weight": 0.6261,
       "n_landings_per_boat": 9.6216,
       "revenue": 0,
-      "catch": 17101.3031,
+      "catch": 17101.3547,
       "n_boats": 3796,
       "month": "August 2024",
       "year": "2024"
@@ -14033,7 +14033,7 @@
       "landing_weight": 0.1262,
       "n_landings_per_boat": 9.6332,
       "revenue": 0,
-      "catch": 3929.3611,
+      "catch": 3929.3762,
       "n_boats": 3796,
       "month": "August 2024",
       "year": "2024"
@@ -14042,7 +14042,7 @@
       "date_bin_start": "2024-08-01",
       "grouped_taxa": "RAX",
       "landing_weight": 0.0747,
-      "n_landings_per_boat": 10.1097,
+      "n_landings_per_boat": 10.1098,
       "revenue": 0,
       "catch": 1777.6697,
       "n_boats": 3796,
@@ -14055,7 +14055,7 @@
       "landing_weight": 1.3842,
       "n_landings_per_boat": 9.6216,
       "revenue": 0,
-      "catch": 34758.6237,
+      "catch": 34758.6598,
       "n_boats": 3796,
       "month": "August 2024",
       "year": "2024"
@@ -14066,7 +14066,7 @@
       "landing_weight": 0.5823,
       "n_landings_per_boat": 9.6216,
       "revenue": 0,
-      "catch": 9123.1289,
+      "catch": 9123.1313,
       "n_boats": 3796,
       "month": "August 2024",
       "year": "2024"
@@ -14077,7 +14077,7 @@
       "landing_weight": 3.4275,
       "n_landings_per_boat": 9.6216,
       "revenue": 0,
-      "catch": 179672.053,
+      "catch": 179672.0834,
       "n_boats": 3796,
       "month": "August 2024",
       "year": "2024"
@@ -14099,7 +14099,7 @@
       "landing_weight": 0.4693,
       "n_landings_per_boat": 10.9316,
       "revenue": 0,
-      "catch": 10307.9469,
+      "catch": 10307.9472,
       "n_boats": 3796,
       "month": "September 2024",
       "year": "2024"
@@ -14110,7 +14110,7 @@
       "landing_weight": 0.586,
       "n_landings_per_boat": 12.3349,
       "revenue": 0,
-      "catch": 18501.6232,
+      "catch": 18501.7547,
       "n_boats": 3796,
       "month": "September 2024",
       "year": "2024"
@@ -14132,7 +14132,7 @@
       "landing_weight": 0.1599,
       "n_landings_per_boat": 12.3349,
       "revenue": 0,
-      "catch": 4975.6237,
+      "catch": 4975.6734,
       "n_boats": 3796,
       "month": "September 2024",
       "year": "2024"
@@ -14154,7 +14154,7 @@
       "landing_weight": 0.0427,
       "n_landings_per_boat": 10.9316,
       "revenue": 0,
-      "catch": 1198.5694,
+      "catch": 1198.5707,
       "n_boats": 3796,
       "month": "September 2024",
       "year": "2024"
@@ -14176,7 +14176,7 @@
       "landing_weight": 0.3372,
       "n_landings_per_boat": 10.9373,
       "revenue": 0,
-      "catch": 7302.1619,
+      "catch": 7302.1636,
       "n_boats": 3796,
       "month": "September 2024",
       "year": "2024"
@@ -14198,7 +14198,7 @@
       "landing_weight": 0.376,
       "n_landings_per_boat": 10.9316,
       "revenue": 0,
-      "catch": 14587.4059,
+      "catch": 14587.4761,
       "n_boats": 3796,
       "month": "September 2024",
       "year": "2024"
@@ -14209,7 +14209,7 @@
       "landing_weight": 0.1074,
       "n_landings_per_boat": 11.2596,
       "revenue": 0,
-      "catch": 3676.2129,
+      "catch": 3676.2365,
       "n_boats": 3796,
       "month": "September 2024",
       "year": "2024"
@@ -14231,7 +14231,7 @@
       "landing_weight": 2.8038,
       "n_landings_per_boat": 10.9316,
       "revenue": 0,
-      "catch": 41315.1669,
+      "catch": 41315.1782,
       "n_boats": 3796,
       "month": "September 2024",
       "year": "2024"
@@ -14242,7 +14242,7 @@
       "landing_weight": 2.9829,
       "n_landings_per_boat": 10.9316,
       "revenue": 0,
-      "catch": 27882.6452,
+      "catch": 27882.6462,
       "n_boats": 3796,
       "month": "September 2024",
       "year": "2024"
@@ -14253,7 +14253,7 @@
       "landing_weight": 1.5683,
       "n_landings_per_boat": 10.9316,
       "revenue": 0,
-      "catch": 79360.0894,
+      "catch": 79360.1258,
       "n_boats": 3796,
       "month": "September 2024",
       "year": "2024"
@@ -14264,7 +14264,7 @@
       "landing_weight": 0.0207,
       "n_landings_per_boat": 11.2159,
       "revenue": 0,
-      "catch": 1493.2567,
+      "catch": 1493.2586,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14275,7 +14275,7 @@
       "landing_weight": 0.6389,
       "n_landings_per_boat": 11.3594,
       "revenue": 0,
-      "catch": 15438.3754,
+      "catch": 15438.3757,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14286,7 +14286,7 @@
       "landing_weight": 0.8887,
       "n_landings_per_boat": 12.8284,
       "revenue": 0,
-      "catch": 30731.4638,
+      "catch": 30731.5383,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14308,7 +14308,7 @@
       "landing_weight": 0.1845,
       "n_landings_per_boat": 12.8284,
       "revenue": 0,
-      "catch": 6634.5086,
+      "catch": 6634.5264,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14319,7 +14319,7 @@
       "landing_weight": 1.2171,
       "n_landings_per_boat": 12.0909,
       "revenue": 0,
-      "catch": 94210.5458,
+      "catch": 94210.5472,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14330,7 +14330,7 @@
       "landing_weight": 0.1004,
       "n_landings_per_boat": 11.3594,
       "revenue": 0,
-      "catch": 3533.6293,
+      "catch": 3533.6319,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14341,7 +14341,7 @@
       "landing_weight": 0.6319,
       "n_landings_per_boat": 12.0909,
       "revenue": 0,
-      "catch": 23850.3646,
+      "catch": 23850.366,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14352,7 +14352,7 @@
       "landing_weight": 0.124,
       "n_landings_per_boat": 11.2898,
       "revenue": 0,
-      "catch": 2844.8093,
+      "catch": 2844.8114,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14374,7 +14374,7 @@
       "landing_weight": 0.5689,
       "n_landings_per_boat": 11.3594,
       "revenue": 0,
-      "catch": 25836.9767,
+      "catch": 25836.9981,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14385,7 +14385,7 @@
       "landing_weight": 0.0988,
       "n_landings_per_boat": 12.0062,
       "revenue": 0,
-      "catch": 3706.2102,
+      "catch": 3706.2139,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14407,7 +14407,7 @@
       "landing_weight": 0.5774,
       "n_landings_per_boat": 11.3594,
       "revenue": 0,
-      "catch": 18286.1018,
+      "catch": 18286.1029,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14418,7 +14418,7 @@
       "landing_weight": 0.6668,
       "n_landings_per_boat": 11.3594,
       "revenue": 0,
-      "catch": 15318.0706,
+      "catch": 15318.0738,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14429,7 +14429,7 @@
       "landing_weight": 1.314,
       "n_landings_per_boat": 11.3594,
       "revenue": 0,
-      "catch": 53682.0318,
+      "catch": 53682.046,
       "n_boats": 3796,
       "month": "October 2024",
       "year": "2024"
@@ -14440,7 +14440,7 @@
       "landing_weight": 0.4458,
       "n_landings_per_boat": 9.3342,
       "revenue": 0,
-      "catch": 14638.8358,
+      "catch": 14638.5638,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14451,7 +14451,7 @@
       "landing_weight": 0.8197,
       "n_landings_per_boat": 10.3325,
       "revenue": 0,
-      "catch": 16325.6069,
+      "catch": 16325.6025,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14462,7 +14462,7 @@
       "landing_weight": 0.7081,
       "n_landings_per_boat": 11.5905,
       "revenue": 0,
-      "catch": 20721.0644,
+      "catch": 20720.6998,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14484,7 +14484,7 @@
       "landing_weight": 0.2831,
       "n_landings_per_boat": 11.5905,
       "revenue": 0,
-      "catch": 10766.0535,
+      "catch": 10765.9549,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14495,7 +14495,7 @@
       "landing_weight": 2.7403,
       "n_landings_per_boat": 10.9813,
       "revenue": 0,
-      "catch": 171661.286,
+      "catch": 171661.2725,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14506,7 +14506,7 @@
       "landing_weight": 0.1667,
       "n_landings_per_boat": 10.3325,
       "revenue": 0,
-      "catch": 5502.096,
+      "catch": 5502.0317,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14517,7 +14517,7 @@
       "landing_weight": 1.0158,
       "n_landings_per_boat": 10.9813,
       "revenue": 0,
-      "catch": 46711.8982,
+      "catch": 46711.84,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14528,7 +14528,7 @@
       "landing_weight": 0.1486,
       "n_landings_per_boat": 11.0845,
       "revenue": 0,
-      "catch": 2537.2836,
+      "catch": 2537.2569,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14550,7 +14550,7 @@
       "landing_weight": 0.4871,
       "n_landings_per_boat": 10.3325,
       "revenue": 0,
-      "catch": 12557.3471,
+      "catch": 12557.2707,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14559,9 +14559,9 @@
       "date_bin_start": "2024-11-01",
       "grouped_taxa": "PWT",
       "landing_weight": 0.0761,
-      "n_landings_per_boat": 9.9482,
+      "n_landings_per_boat": 9.9481,
       "revenue": 0,
-      "catch": 2360.1469,
+      "catch": 2360.1304,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14570,7 +14570,7 @@
       "date_bin_start": "2024-11-01",
       "grouped_taxa": "RAX",
       "landing_weight": 0.2029,
-      "n_landings_per_boat": 10.8273,
+      "n_landings_per_boat": 10.8272,
       "revenue": 0,
       "catch": 5632.4452,
       "n_boats": 3796,
@@ -14583,7 +14583,7 @@
       "landing_weight": 1.137,
       "n_landings_per_boat": 10.3325,
       "revenue": 0,
-      "catch": 35094.9192,
+      "catch": 35094.9074,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14594,7 +14594,7 @@
       "landing_weight": 0.5047,
       "n_landings_per_boat": 10.3325,
       "revenue": 0,
-      "catch": 9276.0698,
+      "catch": 9276.0655,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14605,7 +14605,7 @@
       "landing_weight": 0.8587,
       "n_landings_per_boat": 10.3325,
       "revenue": 0,
-      "catch": 23870.7337,
+      "catch": 23870.6978,
       "n_boats": 3796,
       "month": "November 2024",
       "year": "2024"
@@ -14616,7 +14616,7 @@
       "landing_weight": 0.6361,
       "n_landings_per_boat": 9.9825,
       "revenue": 0,
-      "catch": 22250.5006,
+      "catch": 22249.9136,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14627,7 +14627,7 @@
       "landing_weight": 1.5603,
       "n_landings_per_boat": 10.1979,
       "revenue": 0,
-      "catch": 72991.7086,
+      "catch": 72991.7022,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14638,7 +14638,7 @@
       "landing_weight": 0.5809,
       "n_landings_per_boat": 11.2628,
       "revenue": 0,
-      "catch": 17992.1214,
+      "catch": 17991.663,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14660,7 +14660,7 @@
       "landing_weight": 0.3064,
       "n_landings_per_boat": 11.2628,
       "revenue": 0,
-      "catch": 9096.2005,
+      "catch": 9095.9933,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14671,7 +14671,7 @@
       "landing_weight": 0.5495,
       "n_landings_per_boat": 10.9141,
       "revenue": 0,
-      "catch": 20327.6894,
+      "catch": 20327.6504,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14682,7 +14682,7 @@
       "landing_weight": 0.1749,
       "n_landings_per_boat": 10.1979,
       "revenue": 0,
-      "catch": 6757.4059,
+      "catch": 6757.3206,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14693,7 +14693,7 @@
       "landing_weight": 0.4343,
       "n_landings_per_boat": 10.9141,
       "revenue": 0,
-      "catch": 15132.399,
+      "catch": 15132.1986,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14704,7 +14704,7 @@
       "landing_weight": 1.3198,
       "n_landings_per_boat": 12.4372,
       "revenue": 0,
-      "catch": 42336.7383,
+      "catch": 42336.7142,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14726,7 +14726,7 @@
       "landing_weight": 0.7489,
       "n_landings_per_boat": 10.1979,
       "revenue": 0,
-      "catch": 24695.3806,
+      "catch": 24695.2554,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14737,7 +14737,7 @@
       "landing_weight": 0.0678,
       "n_landings_per_boat": 10.7488,
       "revenue": 0,
-      "catch": 2970.7886,
+      "catch": 2970.7705,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14759,7 +14759,7 @@
       "landing_weight": 0.5153,
       "n_landings_per_boat": 10.1979,
       "revenue": 0,
-      "catch": 17496.1378,
+      "catch": 17496.1075,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14770,7 +14770,7 @@
       "landing_weight": 0.3493,
       "n_landings_per_boat": 10.1979,
       "revenue": 0,
-      "catch": 7861.0536,
+      "catch": 7861.0448,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14781,7 +14781,7 @@
       "landing_weight": 3.0473,
       "n_landings_per_boat": 10.1979,
       "revenue": 0,
-      "catch": 132327.0966,
+      "catch": 132327.0515,
       "n_boats": 3796,
       "month": "December 2024",
       "year": "2024"
@@ -14792,7 +14792,7 @@
       "landing_weight": 0.5054,
       "n_landings_per_boat": 10.3182,
       "revenue": 0,
-      "catch": 14374.6049,
+      "catch": 14374.6161,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14803,7 +14803,7 @@
       "landing_weight": 1.7782,
       "n_landings_per_boat": 11.8288,
       "revenue": 0,
-      "catch": 45912.3265,
+      "catch": 45912.3282,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14814,7 +14814,7 @@
       "landing_weight": 0.781,
       "n_landings_per_boat": 13.1399,
       "revenue": 0,
-      "catch": 19207.2027,
+      "catch": 19207.2117,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14836,7 +14836,7 @@
       "landing_weight": 0.2486,
       "n_landings_per_boat": 13.1399,
       "revenue": 0,
-      "catch": 6695.284,
+      "catch": 6695.2885,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14847,7 +14847,7 @@
       "landing_weight": 0.4188,
       "n_landings_per_boat": 12.1187,
       "revenue": 0,
-      "catch": 41393.4828,
+      "catch": 41393.4829,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14858,7 +14858,7 @@
       "landing_weight": 0.312,
       "n_landings_per_boat": 11.8288,
       "revenue": 0,
-      "catch": 9647.5692,
+      "catch": 9647.575,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14869,7 +14869,7 @@
       "landing_weight": 2.3433,
       "n_landings_per_boat": 12.1187,
       "revenue": 0,
-      "catch": 116872.4476,
+      "catch": 116872.4505,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14880,7 +14880,7 @@
       "landing_weight": 0.3773,
       "n_landings_per_boat": 9.683,
       "revenue": 0,
-      "catch": 6908.5885,
+      "catch": 6908.5898,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14902,7 +14902,7 @@
       "landing_weight": 0.6399,
       "n_landings_per_boat": 11.8288,
       "revenue": 0,
-      "catch": 19489.3464,
+      "catch": 19489.3493,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14913,7 +14913,7 @@
       "landing_weight": 0.1194,
       "n_landings_per_boat": 10.486,
       "revenue": 0,
-      "catch": 3324.2314,
+      "catch": 3324.2323,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14946,7 +14946,7 @@
       "landing_weight": 1.6579,
       "n_landings_per_boat": 11.8288,
       "revenue": 0,
-      "catch": 21411.7211,
+      "catch": 21411.7227,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14957,7 +14957,7 @@
       "landing_weight": 1.8134,
       "n_landings_per_boat": 11.8288,
       "revenue": 0,
-      "catch": 132714.519,
+      "catch": 132714.5201,
       "n_boats": 3796,
       "month": "January 2025",
       "year": "2025"
@@ -14968,7 +14968,7 @@
       "landing_weight": 0.4091,
       "n_landings_per_boat": 9.5429,
       "revenue": 0,
-      "catch": 12216.078,
+      "catch": 12216.1686,
       "n_boats": 3796,
       "month": "February 2025",
       "year": "2025"
@@ -14979,7 +14979,7 @@
       "landing_weight": 1.2787,
       "n_landings_per_boat": 10.5383,
       "revenue": 0,
-      "catch": 28892.2525,
+      "catch": 28892.2549,
       "n_boats": 3796,
       "month": "February 2025",
       "year": "2025"
@@ -14990,7 +14990,7 @@
       "landing_weight": 0.42,
       "n_landings_per_boat": 10.9612,
       "revenue": 0,
-      "catch": 11566.1061,
+      "catch": 11566.163,
       "n_boats": 3796,
       "month": "February 2025",
       "year": "2025"
@@ -15012,7 +15012,7 @@
       "landing_weight": 0.2941,
       "n_landings_per_boat": 10.9612,
       "revenue": 0,
-      "catch": 8240.1618,
+      "catch": 8240.2223,
       "n_boats": 3796,
       "month": "February 2025",
       "year": "2025"
@@ -15034,7 +15034,7 @@
       "landing_weight": 0.1854,
       "n_landings_per_boat": 10.5383,
       "revenue": 0,
-      "catch": 5986.6195,
+      "catch": 5986.6536,
       "n_boats": 3796,
       "month": "February 2025",
       "year": "2025"
@@ -15045,7 +15045,7 @@
       "landing_weight": 1.819,
       "n_landings_per_boat": 10.9825,
       "revenue": 0,
-      "catch": 63890.504,
+      "catch": 63890.5676,
       "n_boats": 3796,
       "month": "February 2025",
       "year": "2025"
@@ -15056,7 +15056,7 @@
       "landing_weight": 0.255,
       "n_landings_per_boat": 8.946,
       "revenue": 0,
-      "catch": 4734.5206,
+      "catch": 4734.5258,
       "n_boats": 3796,
       "month": "February 2025",
       "year": "2025"
@@ -15078,7 +15078,7 @@
       "landing_weight": 0.7374,
       "n_landings_per_boat": 10.5383,
       "revenue": 0,
-      "catch": 18468.5,
+      "catch": 18468.5331,
       "n_boats": 3796,
       "month": "February 2025",
       "year": "2025"
@@ -15089,7 +15089,7 @@
       "landing_weight": 0.0634,
       "n_landings_per_boat": 9.9319,
       "revenue": 0,
-      "catch": 1826.2153,
+      "catch": 1826.2182,
       "n_boats": 3796,
       "month": "February 2025",
       "year": "2025"
@@ -15111,7 +15111,7 @@
       "landing_weight": 1.1765,
       "n_landings_per_boat": 10.5383,
       "revenue": 0,
-      "catch": 41898.649,
+      "catch": 41898.6643,
       "n_boats": 3796,
       "month": "February 2025",
       "year": "2025"
@@ -15133,7 +15133,7 @@
       "landing_weight": 0.809,
       "n_landings_per_boat": 10.5383,
       "revenue": 0,
-      "catch": 28095.0918,
+      "catch": 28095.0985,
       "n_boats": 3796,
       "month": "February 2025",
       "year": "2025"
@@ -15144,7 +15144,7 @@
       "landing_weight": 0.4407,
       "n_landings_per_boat": 9.9813,
       "revenue": 0,
-      "catch": 14571.7445,
+      "catch": 14571.8239,
       "n_boats": 3796,
       "month": "March 2025",
       "year": "2025"
@@ -15166,7 +15166,7 @@
       "landing_weight": 0.658,
       "n_landings_per_boat": 11.8489,
       "revenue": 0,
-      "catch": 22291.1795,
+      "catch": 22291.276,
       "n_boats": 3796,
       "month": "March 2025",
       "year": "2025"
@@ -15188,7 +15188,7 @@
       "landing_weight": 0.2305,
       "n_landings_per_boat": 11.8489,
       "revenue": 0,
-      "catch": 6998.2068,
+      "catch": 6998.2394,
       "n_boats": 3796,
       "month": "March 2025",
       "year": "2025"
@@ -15210,7 +15210,7 @@
       "landing_weight": 0.1841,
       "n_landings_per_boat": 10.9593,
       "revenue": 0,
-      "catch": 6000.128,
+      "catch": 6000.1497,
       "n_boats": 3796,
       "month": "March 2025",
       "year": "2025"
@@ -15221,7 +15221,7 @@
       "landing_weight": 2.0048,
       "n_landings_per_boat": 11.4754,
       "revenue": 0,
-      "catch": 129671.5714,
+      "catch": 129671.5749,
       "n_boats": 3796,
       "month": "March 2025",
       "year": "2025"
@@ -15232,7 +15232,7 @@
       "landing_weight": 0.1125,
       "n_landings_per_boat": 9.6044,
       "revenue": 0,
-      "catch": 1830.1921,
+      "catch": 1830.1952,
       "n_boats": 3796,
       "month": "March 2025",
       "year": "2025"
@@ -15254,7 +15254,7 @@
       "landing_weight": 0.6605,
       "n_landings_per_boat": 10.9593,
       "revenue": 0,
-      "catch": 15487.3131,
+      "catch": 15487.3414,
       "n_boats": 3796,
       "month": "March 2025",
       "year": "2025"
@@ -15265,7 +15265,7 @@
       "landing_weight": 0.2173,
       "n_landings_per_boat": 10.4512,
       "revenue": 0,
-      "catch": 6464.9662,
+      "catch": 6464.9691,
       "n_boats": 3796,
       "month": "March 2025",
       "year": "2025"
@@ -15287,7 +15287,7 @@
       "landing_weight": 0.7762,
       "n_landings_per_boat": 10.9593,
       "revenue": 0,
-      "catch": 27947.7523,
+      "catch": 27947.761,
       "n_boats": 3796,
       "month": "March 2025",
       "year": "2025"
@@ -15298,7 +15298,7 @@
       "landing_weight": 0.5928,
       "n_landings_per_boat": 10.9593,
       "revenue": 0,
-      "catch": 9679.0552,
+      "catch": 9679.06,
       "n_boats": 3796,
       "month": "March 2025",
       "year": "2025"
@@ -15309,7 +15309,7 @@
       "landing_weight": 1.4375,
       "n_landings_per_boat": 10.9593,
       "revenue": 0,
-      "catch": 73101.8848,
+      "catch": 73101.9018,
       "n_boats": 3796,
       "month": "March 2025",
       "year": "2025"
@@ -15320,7 +15320,7 @@
       "landing_weight": 0.1272,
       "n_landings_per_boat": 10.9709,
       "revenue": 0,
-      "catch": 4475.6578,
+      "catch": 4475.6971,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15331,7 +15331,7 @@
       "landing_weight": 0.5891,
       "n_landings_per_boat": 11.5509,
       "revenue": 0,
-      "catch": 14325.1853,
+      "catch": 14325.186,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15342,7 +15342,7 @@
       "landing_weight": 0.5332,
       "n_landings_per_boat": 12.3942,
       "revenue": 0,
-      "catch": 19272.6655,
+      "catch": 19272.7957,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15364,7 +15364,7 @@
       "landing_weight": 0.219,
       "n_landings_per_boat": 12.3942,
       "revenue": 0,
-      "catch": 9563.1598,
+      "catch": 9563.2142,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15375,7 +15375,7 @@
       "landing_weight": 0.2299,
       "n_landings_per_boat": 12.0961,
       "revenue": 0,
-      "catch": 22122.0437,
+      "catch": 22122.0448,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15386,7 +15386,7 @@
       "landing_weight": 0.1268,
       "n_landings_per_boat": 11.5509,
       "revenue": 0,
-      "catch": 5649.2394,
+      "catch": 5649.2572,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15397,7 +15397,7 @@
       "landing_weight": 1.7648,
       "n_landings_per_boat": 12.0961,
       "revenue": 0,
-      "catch": 98575.574,
+      "catch": 98575.5752,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15408,7 +15408,7 @@
       "landing_weight": 0.1615,
       "n_landings_per_boat": 11.4774,
       "revenue": 0,
-      "catch": 4030.5911,
+      "catch": 4030.5935,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15430,7 +15430,7 @@
       "landing_weight": 0.341,
       "n_landings_per_boat": 11.5509,
       "revenue": 0,
-      "catch": 11501.0742,
+      "catch": 11501.1099,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15441,7 +15441,7 @@
       "landing_weight": 0.1495,
       "n_landings_per_boat": 11.5126,
       "revenue": 0,
-      "catch": 7311.813,
+      "catch": 7311.824,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15463,7 +15463,7 @@
       "landing_weight": 1.1433,
       "n_landings_per_boat": 11.5509,
       "revenue": 0,
-      "catch": 34791.3883,
+      "catch": 34791.4416,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15474,7 +15474,7 @@
       "landing_weight": 1.0649,
       "n_landings_per_boat": 11.5509,
       "revenue": 0,
-      "catch": 37912.7589,
+      "catch": 37912.7591,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15485,7 +15485,7 @@
       "landing_weight": 1.0763,
       "n_landings_per_boat": 11.5509,
       "revenue": 0,
-      "catch": 47348.8134,
+      "catch": 47348.8538,
       "n_boats": 3796,
       "month": "April 2025",
       "year": "2025"
@@ -15507,7 +15507,7 @@
       "landing_weight": 1.0853,
       "n_landings_per_boat": 11.1999,
       "revenue": 0,
-      "catch": 26288.2732,
+      "catch": 26288.2746,
       "n_boats": 3796,
       "month": "May 2025",
       "year": "2025"
@@ -15518,7 +15518,7 @@
       "landing_weight": 0.8837,
       "n_landings_per_boat": 12.2558,
       "revenue": 0,
-      "catch": 32319.9219,
+      "catch": 32320.0735,
       "n_boats": 3796,
       "month": "May 2025",
       "year": "2025"
@@ -15540,7 +15540,7 @@
       "landing_weight": 0.3213,
       "n_landings_per_boat": 12.2558,
       "revenue": 0,
-      "catch": 10767.1388,
+      "catch": 10767.2042,
       "n_boats": 3796,
       "month": "May 2025",
       "year": "2025"
@@ -15562,7 +15562,7 @@
       "landing_weight": 0.1254,
       "n_landings_per_boat": 11.1999,
       "revenue": 0,
-      "catch": 4409.3217,
+      "catch": 4409.3235,
       "n_boats": 3796,
       "month": "May 2025",
       "year": "2025"
@@ -15584,7 +15584,7 @@
       "landing_weight": 1.074,
       "n_landings_per_boat": 11.5826,
       "revenue": 0,
-      "catch": 24752.0367,
+      "catch": 24752.0373,
       "n_boats": 3796,
       "month": "May 2025",
       "year": "2025"
@@ -15606,7 +15606,7 @@
       "landing_weight": 0.7513,
       "n_landings_per_boat": 11.1999,
       "revenue": 0,
-      "catch": 27027.9379,
+      "catch": 27027.9797,
       "n_boats": 3796,
       "month": "May 2025",
       "year": "2025"
@@ -15615,9 +15615,9 @@
       "date_bin_start": "2025-05-01",
       "grouped_taxa": "PWT",
       "landing_weight": 0.1184,
-      "n_landings_per_boat": 11.25,
+      "n_landings_per_boat": 11.2501,
       "revenue": 0,
-      "catch": 4255.4033,
+      "catch": 4255.4198,
       "n_boats": 3796,
       "month": "May 2025",
       "year": "2025"
@@ -15639,7 +15639,7 @@
       "landing_weight": 0.6827,
       "n_landings_per_boat": 11.1999,
       "revenue": 0,
-      "catch": 17933.2838,
+      "catch": 17933.2878,
       "n_boats": 3796,
       "month": "May 2025",
       "year": "2025"
@@ -15650,7 +15650,7 @@
       "landing_weight": 0.3552,
       "n_landings_per_boat": 11.1999,
       "revenue": 0,
-      "catch": 4791.5995,
+      "catch": 4791.5996,
       "n_boats": 3796,
       "month": "May 2025",
       "year": "2025"
@@ -15661,7 +15661,7 @@
       "landing_weight": 0.6962,
       "n_landings_per_boat": 11.1999,
       "revenue": 0,
-      "catch": 20517.6798,
+      "catch": 20517.7366,
       "n_boats": 3796,
       "month": "May 2025",
       "year": "2025"
@@ -15683,7 +15683,7 @@
       "landing_weight": 1.4412,
       "n_landings_per_boat": 11.0683,
       "revenue": 0,
-      "catch": 37284.9331,
+      "catch": 37284.9337,
       "n_boats": 3796,
       "month": "June 2025",
       "year": "2025"
@@ -15694,7 +15694,7 @@
       "landing_weight": 0.6343,
       "n_landings_per_boat": 12.1098,
       "revenue": 0,
-      "catch": 17504.8083,
+      "catch": 17504.9795,
       "n_boats": 3796,
       "month": "June 2025",
       "year": "2025"
@@ -15716,7 +15716,7 @@
       "landing_weight": 0.2225,
       "n_landings_per_boat": 12.1098,
       "revenue": 0,
-      "catch": 9056.9867,
+      "catch": 9057.0334,
       "n_boats": 3796,
       "month": "June 2025",
       "year": "2025"
@@ -15727,7 +15727,7 @@
       "landing_weight": 0.3276,
       "n_landings_per_boat": 11.6731,
       "revenue": 0,
-      "catch": 26014.9469,
+      "catch": 26014.9485,
       "n_boats": 3796,
       "month": "June 2025",
       "year": "2025"
@@ -15738,7 +15738,7 @@
       "landing_weight": 0.2244,
       "n_landings_per_boat": 11.0683,
       "revenue": 0,
-      "catch": 7329.8715,
+      "catch": 7329.873,
       "n_boats": 3796,
       "month": "June 2025",
       "year": "2025"
@@ -15760,7 +15760,7 @@
       "landing_weight": 0.0808,
       "n_landings_per_boat": 11.4619,
       "revenue": 0,
-      "catch": 1014.555,
+      "catch": 1014.5573,
       "n_boats": 3796,
       "month": "June 2025",
       "year": "2025"
@@ -15782,7 +15782,7 @@
       "landing_weight": 0.7804,
       "n_landings_per_boat": 11.0683,
       "revenue": 0,
-      "catch": 22391.9446,
+      "catch": 22391.9768,
       "n_boats": 3796,
       "month": "June 2025",
       "year": "2025"
@@ -15793,7 +15793,7 @@
       "landing_weight": 0.1566,
       "n_landings_per_boat": 11.2262,
       "revenue": 0,
-      "catch": 5223.8617,
+      "catch": 5223.876,
       "n_boats": 3796,
       "month": "June 2025",
       "year": "2025"
@@ -15826,7 +15826,7 @@
       "landing_weight": 0.6489,
       "n_landings_per_boat": 11.0683,
       "revenue": 0,
-      "catch": 8796.2934,
+      "catch": 8796.2938,
       "n_boats": 3796,
       "month": "June 2025",
       "year": "2025"
@@ -15837,7 +15837,7 @@
       "landing_weight": 0.9843,
       "n_landings_per_boat": 11.0683,
       "revenue": 0,
-      "catch": 31533.5738,
+      "catch": 31533.6739,
       "n_boats": 3796,
       "month": "June 2025",
       "year": "2025"
@@ -15870,7 +15870,7 @@
       "landing_weight": 0.6948,
       "n_landings_per_boat": 11.197,
       "revenue": 0,
-      "catch": 21054.3375,
+      "catch": 21054.4466,
       "n_boats": 3796,
       "month": "July 2025",
       "year": "2025"
@@ -15892,7 +15892,7 @@
       "landing_weight": 0.21,
       "n_landings_per_boat": 11.197,
       "revenue": 0,
-      "catch": 5695.2999,
+      "catch": 5695.3222,
       "n_boats": 3796,
       "month": "July 2025",
       "year": "2025"
@@ -15903,7 +15903,7 @@
       "landing_weight": 0.2273,
       "n_landings_per_boat": 11.0971,
       "revenue": 0,
-      "catch": 16856.6599,
+      "catch": 16856.6603,
       "n_boats": 3796,
       "month": "July 2025",
       "year": "2025"
@@ -15914,7 +15914,7 @@
       "landing_weight": 0.1121,
       "n_landings_per_boat": 10.5038,
       "revenue": 0,
-      "catch": 3281.573,
+      "catch": 3281.5751,
       "n_boats": 3796,
       "month": "July 2025",
       "year": "2025"
@@ -15925,7 +15925,7 @@
       "landing_weight": 1.821,
       "n_landings_per_boat": 11.0971,
       "revenue": 0,
-      "catch": 96590.9202,
+      "catch": 96590.9203,
       "n_boats": 3796,
       "month": "July 2025",
       "year": "2025"
@@ -15936,7 +15936,7 @@
       "landing_weight": 0.1643,
       "n_landings_per_boat": 10.3396,
       "revenue": 0,
-      "catch": 2730.1922,
+      "catch": 2730.1934,
       "n_boats": 3796,
       "month": "July 2025",
       "year": "2025"
@@ -15958,7 +15958,7 @@
       "landing_weight": 0.6887,
       "n_landings_per_boat": 10.5038,
       "revenue": 0,
-      "catch": 18622.7298,
+      "catch": 18622.7592,
       "n_boats": 3796,
       "month": "July 2025",
       "year": "2025"
@@ -15969,7 +15969,7 @@
       "landing_weight": 0.1098,
       "n_landings_per_boat": 10.486,
       "revenue": 0,
-      "catch": 3477.8603,
+      "catch": 3477.8731,
       "n_boats": 3796,
       "month": "July 2025",
       "year": "2025"
@@ -16013,7 +16013,7 @@
       "landing_weight": 1.4009,
       "n_landings_per_boat": 10.5038,
       "revenue": 0,
-      "catch": 49825.9193,
+      "catch": 49825.9671,
       "n_boats": 3796,
       "month": "July 2025",
       "year": "2025"
@@ -16046,7 +16046,7 @@
       "landing_weight": 0.5333,
       "n_landings_per_boat": 11.9761,
       "revenue": 0,
-      "catch": 16782.6506,
+      "catch": 16782.7499,
       "n_boats": 3796,
       "month": "August 2025",
       "year": "2025"
@@ -16068,7 +16068,7 @@
       "landing_weight": 0.3173,
       "n_landings_per_boat": 11.9761,
       "revenue": 0,
-      "catch": 9847.1451,
+      "catch": 9847.2019,
       "n_boats": 3796,
       "month": "August 2025",
       "year": "2025"
@@ -16090,7 +16090,7 @@
       "landing_weight": 0.1436,
       "n_landings_per_boat": 10.8367,
       "revenue": 0,
-      "catch": 5594.5813,
+      "catch": 5594.5833,
       "n_boats": 3796,
       "month": "August 2025",
       "year": "2025"
@@ -16112,7 +16112,7 @@
       "landing_weight": 0.4832,
       "n_landings_per_boat": 11.3936,
       "revenue": 0,
-      "catch": 13086.5031,
+      "catch": 13086.5056,
       "n_boats": 3796,
       "month": "August 2025",
       "year": "2025"
@@ -16134,7 +16134,7 @@
       "landing_weight": 0.7196,
       "n_landings_per_boat": 10.8367,
       "revenue": 0,
-      "catch": 19719.6107,
+      "catch": 19719.663,
       "n_boats": 3796,
       "month": "August 2025",
       "year": "2025"
@@ -16145,7 +16145,7 @@
       "landing_weight": 0.3149,
       "n_landings_per_boat": 11.2148,
       "revenue": 0,
-      "catch": 12097.4656,
+      "catch": 12097.4833,
       "n_boats": 3796,
       "month": "August 2025",
       "year": "2025"
@@ -16167,7 +16167,7 @@
       "landing_weight": 1.3188,
       "n_landings_per_boat": 10.8367,
       "revenue": 0,
-      "catch": 37188.3999,
+      "catch": 37188.4056,
       "n_boats": 3796,
       "month": "August 2025",
       "year": "2025"
@@ -16178,7 +16178,7 @@
       "landing_weight": 0.5399,
       "n_landings_per_boat": 10.8367,
       "revenue": 0,
-      "catch": 11820.1413,
+      "catch": 11820.1415,
       "n_boats": 3796,
       "month": "August 2025",
       "year": "2025"
@@ -16189,7 +16189,7 @@
       "landing_weight": 2.8834,
       "n_landings_per_boat": 10.8367,
       "revenue": 0,
-      "catch": 151447.6183,
+      "catch": 151447.6542,
       "n_boats": 3796,
       "month": "August 2025",
       "year": "2025"
@@ -16198,7 +16198,7 @@
       "date_bin_start": "2025-09-01",
       "grouped_taxa": "BEN",
       "landing_weight": 0.0025,
-      "n_landings_per_boat": 10.841,
+      "n_landings_per_boat": 10.8409,
       "revenue": 0,
       "catch": 47.8889,
       "n_boats": 3796,
@@ -16211,7 +16211,7 @@
       "landing_weight": 1.0092,
       "n_landings_per_boat": 11.1721,
       "revenue": 0,
-      "catch": 33716.0712,
+      "catch": 33716.0639,
       "n_boats": 3796,
       "month": "September 2025",
       "year": "2025"
@@ -16220,9 +16220,9 @@
       "date_bin_start": "2025-09-01",
       "grouped_taxa": "CJX",
       "landing_weight": 1.1402,
-      "n_landings_per_boat": 12.3015,
+      "n_landings_per_boat": 12.3014,
       "revenue": 0,
-      "catch": 35034.9576,
+      "catch": 35034.617,
       "n_boats": 3796,
       "month": "September 2025",
       "year": "2025"
@@ -16242,9 +16242,9 @@
       "date_bin_start": "2025-09-01",
       "grouped_taxa": "EMP",
       "landing_weight": 0.2826,
-      "n_landings_per_boat": 12.3015,
+      "n_landings_per_boat": 12.3014,
       "revenue": 0,
-      "catch": 8280.7073,
+      "catch": 8280.6236,
       "n_boats": 3796,
       "month": "September 2025",
       "year": "2025"
@@ -16266,7 +16266,7 @@
       "landing_weight": 0.0939,
       "n_landings_per_boat": 11.1721,
       "revenue": 0,
-      "catch": 2654.9136,
+      "catch": 2654.9073,
       "n_boats": 3796,
       "month": "September 2025",
       "year": "2025"
@@ -16288,7 +16288,7 @@
       "landing_weight": 0.1351,
       "n_landings_per_boat": 11.5498,
       "revenue": 0,
-      "catch": 1899.4281,
+      "catch": 1899.4235,
       "n_boats": 3796,
       "month": "September 2025",
       "year": "2025"
@@ -16310,7 +16310,7 @@
       "landing_weight": 0.6471,
       "n_landings_per_boat": 11.1721,
       "revenue": 0,
-      "catch": 35365.982,
+      "catch": 35365.9135,
       "n_boats": 3796,
       "month": "September 2025",
       "year": "2025"
@@ -16321,7 +16321,7 @@
       "landing_weight": 0.0587,
       "n_landings_per_boat": 11.6032,
       "revenue": 0,
-      "catch": 1836.3952,
+      "catch": 1836.3781,
       "n_boats": 3796,
       "month": "September 2025",
       "year": "2025"
@@ -16365,7 +16365,7 @@
       "landing_weight": 4.6033,
       "n_landings_per_boat": 11.1721,
       "revenue": 0,
-      "catch": 250167.8214,
+      "catch": 250167.7621,
       "n_boats": 3796,
       "month": "September 2025",
       "year": "2025"
@@ -16376,7 +16376,7 @@
       "landing_weight": 0.0516,
       "n_landings_per_boat": 9.6077,
       "revenue": 0,
-      "catch": 2506.0297,
+      "catch": 2506.0184,
       "n_boats": 3796,
       "month": "October 2025",
       "year": "2025"
@@ -16398,7 +16398,7 @@
       "landing_weight": 0.916,
       "n_landings_per_boat": 11.2839,
       "revenue": 0,
-      "catch": 32185.3886,
+      "catch": 32185.1467,
       "n_boats": 3796,
       "month": "October 2025",
       "year": "2025"
@@ -16420,7 +16420,7 @@
       "landing_weight": 0.3878,
       "n_landings_per_boat": 11.2839,
       "revenue": 0,
-      "catch": 19664.2973,
+      "catch": 19664.2126,
       "n_boats": 3796,
       "month": "October 2025",
       "year": "2025"
@@ -16442,7 +16442,7 @@
       "landing_weight": 0.1775,
       "n_landings_per_boat": 9.9928,
       "revenue": 0,
-      "catch": 13990.3958,
+      "catch": 13990.3856,
       "n_boats": 3796,
       "month": "October 2025",
       "year": "2025"
@@ -16464,7 +16464,7 @@
       "landing_weight": 0.1734,
       "n_landings_per_boat": 10.9832,
       "revenue": 0,
-      "catch": 3050.5061,
+      "catch": 3050.5033,
       "n_boats": 3796,
       "month": "October 2025",
       "year": "2025"
@@ -16486,7 +16486,7 @@
       "landing_weight": 0.6001,
       "n_landings_per_boat": 9.9928,
       "revenue": 0,
-      "catch": 22279.9913,
+      "catch": 22279.9329,
       "n_boats": 3796,
       "month": "October 2025",
       "year": "2025"
@@ -16497,7 +16497,7 @@
       "landing_weight": 0.1217,
       "n_landings_per_boat": 10.1033,
       "revenue": 0,
-      "catch": 4337.1916,
+      "catch": 4337.1702,
       "n_boats": 3796,
       "month": "October 2025",
       "year": "2025"
@@ -16519,7 +16519,7 @@
       "landing_weight": 1.0191,
       "n_landings_per_boat": 9.9928,
       "revenue": 0,
-      "catch": 31508.0116,
+      "catch": 31508.011,
       "n_boats": 3796,
       "month": "October 2025",
       "year": "2025"
@@ -16541,7 +16541,7 @@
       "landing_weight": 1.0065,
       "n_landings_per_boat": 9.9928,
       "revenue": 0,
-      "catch": 37761.0934,
+      "catch": 37761.0622,
       "n_boats": 3796,
       "month": "October 2025",
       "year": "2025"
@@ -16552,7 +16552,7 @@
       "landing_weight": 0.279,
       "n_landings_per_boat": 9.1858,
       "revenue": 0,
-      "catch": 10006.5348,
+      "catch": 10006.4378,
       "n_boats": 3796,
       "month": "November 2025",
       "year": "2025"
@@ -16574,7 +16574,7 @@
       "landing_weight": 1.0288,
       "n_landings_per_boat": 10.5132,
       "revenue": 0,
-      "catch": 32126.968,
+      "catch": 32126.4593,
       "n_boats": 3796,
       "month": "November 2025",
       "year": "2025"
@@ -16596,7 +16596,7 @@
       "landing_weight": 0.2802,
       "n_landings_per_boat": 10.5132,
       "revenue": 0,
-      "catch": 7810.9493,
+      "catch": 7810.8172,
       "n_boats": 3796,
       "month": "November 2025",
       "year": "2025"
@@ -16605,9 +16605,9 @@
       "date_bin_start": "2025-11-01",
       "grouped_taxa": "FLY",
       "landing_weight": 0.214,
-      "n_landings_per_boat": 10.1608,
+      "n_landings_per_boat": 10.1607,
       "revenue": 0,
-      "catch": 20893.0397,
+      "catch": 20893.0363,
       "n_boats": 3796,
       "month": "November 2025",
       "year": "2025"
@@ -16618,7 +16618,7 @@
       "landing_weight": 0.5643,
       "n_landings_per_boat": 9.5467,
       "revenue": 0,
-      "catch": 21385.6393,
+      "catch": 21385.6132,
       "n_boats": 3796,
       "month": "November 2025",
       "year": "2025"
@@ -16627,9 +16627,9 @@
       "date_bin_start": "2025-11-01",
       "grouped_taxa": "GZP",
       "landing_weight": 0.3124,
-      "n_landings_per_boat": 10.1608,
+      "n_landings_per_boat": 10.1607,
       "revenue": 0,
-      "catch": 12536.3442,
+      "catch": 12536.3168,
       "n_boats": 3796,
       "month": "November 2025",
       "year": "2025"
@@ -16640,7 +16640,7 @@
       "landing_weight": 0.8305,
       "n_landings_per_boat": 9.6194,
       "revenue": 0,
-      "catch": 24489.558,
+      "catch": 24489.548,
       "n_boats": 3796,
       "month": "November 2025",
       "year": "2025"
@@ -16662,7 +16662,7 @@
       "landing_weight": 0.4552,
       "n_landings_per_boat": 9.5467,
       "revenue": 0,
-      "catch": 14687.5104,
+      "catch": 14687.4337,
       "n_boats": 3796,
       "month": "November 2025",
       "year": "2025"
@@ -16673,7 +16673,7 @@
       "landing_weight": 0.1205,
       "n_landings_per_boat": 9.8251,
       "revenue": 0,
-      "catch": 4182.5378,
+      "catch": 4182.5012,
       "n_boats": 3796,
       "month": "November 2025",
       "year": "2025"
@@ -16695,7 +16695,7 @@
       "landing_weight": 1.0658,
       "n_landings_per_boat": 9.5467,
       "revenue": 0,
-      "catch": 35876.32,
+      "catch": 35876.3122,
       "n_boats": 3796,
       "month": "November 2025",
       "year": "2025"
@@ -16717,7 +16717,7 @@
       "landing_weight": 2.091,
       "n_landings_per_boat": 9.5467,
       "revenue": 0,
-      "catch": 109907.1631,
+      "catch": 109907.1176,
       "n_boats": 3796,
       "month": "November 2025",
       "year": "2025"
@@ -16728,7 +16728,7 @@
       "landing_weight": 0.2893,
       "n_landings_per_boat": 9.1339,
       "revenue": 0,
-      "catch": 10149.0295,
+      "catch": 10148.9441,
       "n_boats": 3796,
       "month": "December 2025",
       "year": "2025"
@@ -16739,7 +16739,7 @@
       "landing_weight": 0.5042,
       "n_landings_per_boat": 9.4151,
       "revenue": 0,
-      "catch": 11185.6303,
+      "catch": 11185.6291,
       "n_boats": 3796,
       "month": "December 2025",
       "year": "2025"
@@ -16750,7 +16750,7 @@
       "landing_weight": 0.8951,
       "n_landings_per_boat": 10.2185,
       "revenue": 0,
-      "catch": 28645.1483,
+      "catch": 28644.8442,
       "n_boats": 3796,
       "month": "December 2025",
       "year": "2025"
@@ -16772,7 +16772,7 @@
       "landing_weight": 0.3391,
       "n_landings_per_boat": 10.2185,
       "revenue": 0,
-      "catch": 9988.3053,
+      "catch": 9988.1894,
       "n_boats": 3796,
       "month": "December 2025",
       "year": "2025"
@@ -16783,7 +16783,7 @@
       "landing_weight": 0.7762,
       "n_landings_per_boat": 9.9622,
       "revenue": 0,
-      "catch": 70441.5064,
+      "catch": 70441.4852,
       "n_boats": 3796,
       "month": "December 2025",
       "year": "2025"
@@ -16794,7 +16794,7 @@
       "landing_weight": 0.1988,
       "n_landings_per_boat": 9.4151,
       "revenue": 0,
-      "catch": 14047.8761,
+      "catch": 14047.8632,
       "n_boats": 3796,
       "month": "December 2025",
       "year": "2025"
@@ -16805,7 +16805,7 @@
       "landing_weight": 1.0551,
       "n_landings_per_boat": 9.9622,
       "revenue": 0,
-      "catch": 40259.3301,
+      "catch": 40259.3222,
       "n_boats": 3796,
       "month": "December 2025",
       "year": "2025"
@@ -16816,7 +16816,7 @@
       "landing_weight": 0.2255,
       "n_landings_per_boat": 9.7547,
       "revenue": 0,
-      "catch": 4437.1666,
+      "catch": 4437.1602,
       "n_boats": 3796,
       "month": "December 2025",
       "year": "2025"
@@ -16838,7 +16838,7 @@
       "landing_weight": 0.4327,
       "n_landings_per_boat": 9.4151,
       "revenue": 0,
-      "catch": 12358.0625,
+      "catch": 12357.9795,
       "n_boats": 3796,
       "month": "December 2025",
       "year": "2025"
@@ -16849,7 +16849,7 @@
       "landing_weight": 0.128,
       "n_landings_per_boat": 9.7076,
       "revenue": 0,
-      "catch": 3944.0573,
+      "catch": 3944.0176,
       "n_boats": 3796,
       "month": "December 2025",
       "year": "2025"
@@ -16893,7 +16893,7 @@
       "landing_weight": 0.6852,
       "n_landings_per_boat": 9.4151,
       "revenue": 0,
-      "catch": 18935.4067,
+      "catch": 18935.3757,
       "n_boats": 3796,
       "month": "December 2025",
       "year": "2025"
@@ -16904,7 +16904,7 @@
       "landing_weight": 0.2643,
       "n_landings_per_boat": 10.7378,
       "revenue": 0,
-      "catch": 8211.9638,
+      "catch": 8212.085,
       "n_boats": 3796,
       "month": "January 2026",
       "year": "2026"
@@ -16924,9 +16924,9 @@
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "CJX",
       "landing_weight": 0.7828,
-      "n_landings_per_boat": 13.2004,
+      "n_landings_per_boat": 13.2005,
       "revenue": 0,
-      "catch": 23028.5967,
+      "catch": 23028.9695,
       "n_boats": 3796,
       "month": "January 2026",
       "year": "2026"
@@ -16946,9 +16946,9 @@
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "EMP",
       "landing_weight": 0.3563,
-      "n_landings_per_boat": 13.2004,
+      "n_landings_per_boat": 13.2005,
       "revenue": 0,
-      "catch": 11480.6917,
+      "catch": 11480.876,
       "n_boats": 3796,
       "month": "January 2026",
       "year": "2026"
@@ -16970,7 +16970,7 @@
       "landing_weight": 0.0918,
       "n_landings_per_boat": 12.1939,
       "revenue": 0,
-      "catch": 3172.5799,
+      "catch": 3172.5874,
       "n_boats": 3796,
       "month": "January 2026",
       "year": "2026"
@@ -16992,7 +16992,7 @@
       "landing_weight": 0.1994,
       "n_landings_per_boat": 10.9021,
       "revenue": 0,
-      "catch": 3338.4904,
+      "catch": 3338.4922,
       "n_boats": 3796,
       "month": "January 2026",
       "year": "2026"
@@ -17014,7 +17014,7 @@
       "landing_weight": 0.6971,
       "n_landings_per_boat": 12.1939,
       "revenue": 0,
-      "catch": 23239.7602,
+      "catch": 23239.8867,
       "n_boats": 3796,
       "month": "January 2026",
       "year": "2026"
@@ -17025,7 +17025,7 @@
       "landing_weight": 0.1209,
       "n_landings_per_boat": 11.0089,
       "revenue": 0,
-      "catch": 3510.4848,
+      "catch": 3510.5165,
       "n_boats": 3796,
       "month": "January 2026",
       "year": "2026"
@@ -17069,7 +17069,7 @@
       "landing_weight": 1.122,
       "n_landings_per_boat": 12.1939,
       "revenue": 0,
-      "catch": 62777.5112,
+      "catch": 62777.5226,
       "n_boats": 3796,
       "month": "January 2026",
       "year": "2026"
@@ -17078,9 +17078,9 @@
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "BEN",
       "landing_weight": 0.2326,
-      "n_landings_per_boat": 10.663,
+      "n_landings_per_boat": 10.6629,
       "revenue": 0,
-      "catch": 10122.908,
+      "catch": 10124.6234,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17089,9 +17089,9 @@
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "CGX",
       "landing_weight": 1.4356,
-      "n_landings_per_boat": 11.7269,
+      "n_landings_per_boat": 11.7268,
       "revenue": 0,
-      "catch": 39715.435,
+      "catch": 39715.6709,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17099,10 +17099,10 @@
     {
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "CJX",
-      "landing_weight": 0.4609,
-      "n_landings_per_boat": 12.8115,
+      "landing_weight": 0.461,
+      "n_landings_per_boat": 12.8114,
       "revenue": 0,
-      "catch": 17706.5865,
+      "catch": 17711.6536,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17111,9 +17111,9 @@
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "CLP",
       "landing_weight": 2.4994,
-      "n_landings_per_boat": 11.7269,
+      "n_landings_per_boat": 11.7268,
       "revenue": 0,
-      "catch": 140062.5246,
+      "catch": 140062.5318,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17122,9 +17122,9 @@
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "EMP",
       "landing_weight": 0.1667,
-      "n_landings_per_boat": 12.8115,
+      "n_landings_per_boat": 12.8114,
       "revenue": 0,
-      "catch": 6654.1569,
+      "catch": 6656.7495,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17133,9 +17133,9 @@
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "FLY",
       "landing_weight": 0.4702,
-      "n_landings_per_boat": 12.2377,
+      "n_landings_per_boat": 12.2376,
       "revenue": 0,
-      "catch": 39195.1254,
+      "catch": 39195.1397,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17144,9 +17144,9 @@
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "GPX",
       "landing_weight": 0.1054,
-      "n_landings_per_boat": 11.7269,
+      "n_landings_per_boat": 11.7268,
       "revenue": 0,
-      "catch": 4153.9724,
+      "catch": 4151.3333,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17155,9 +17155,9 @@
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "GZP",
       "landing_weight": 1.5115,
-      "n_landings_per_boat": 12.2377,
+      "n_landings_per_boat": 12.2376,
       "revenue": 0,
-      "catch": 77561.4478,
+      "catch": 77561.8668,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17166,9 +17166,9 @@
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "LWX",
       "landing_weight": 0.2459,
-      "n_landings_per_boat": 11.0695,
+      "n_landings_per_boat": 11.0693,
       "revenue": 0,
-      "catch": 5520.5754,
+      "catch": 5521.6361,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17187,10 +17187,10 @@
     {
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "MZZ",
-      "landing_weight": 0.7116,
-      "n_landings_per_boat": 11.7269,
+      "landing_weight": 0.7114,
+      "n_landings_per_boat": 11.7268,
       "revenue": 0,
-      "catch": 25145.9475,
+      "catch": 25136.1128,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17198,10 +17198,10 @@
     {
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "PWT",
-      "landing_weight": 0.0989,
-      "n_landings_per_boat": 11.1184,
+      "landing_weight": 0.0987,
+      "n_landings_per_boat": 11.1183,
       "revenue": 0,
-      "catch": 3550.7372,
+      "catch": 3538.9107,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17210,9 +17210,9 @@
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "RAX",
       "landing_weight": 0.2595,
-      "n_landings_per_boat": 12.2022,
+      "n_landings_per_boat": 12.2021,
       "revenue": 0,
-      "catch": 9487.7838,
+      "catch": 9488.1886,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17221,9 +17221,9 @@
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "SDX",
       "landing_weight": 1.0114,
-      "n_landings_per_boat": 11.7269,
+      "n_landings_per_boat": 11.7268,
       "revenue": 0,
-      "catch": 37742.2674,
+      "catch": 37742.9996,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17232,9 +17232,9 @@
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "SNA",
       "landing_weight": 0.8146,
-      "n_landings_per_boat": 11.7269,
+      "n_landings_per_boat": 11.7268,
       "revenue": 0,
-      "catch": 21280.45,
+      "catch": 21283.1678,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17242,10 +17242,10 @@
     {
       "date_bin_start": "2026-02-01",
       "grouped_taxa": "TUN",
-      "landing_weight": 1.254,
-      "n_landings_per_boat": 11.7269,
+      "landing_weight": 1.2541,
+      "n_landings_per_boat": 11.7268,
       "revenue": 0,
-      "catch": 74677.1235,
+      "catch": 74681.1752,
       "n_boats": 3796,
       "month": "February 2026",
       "year": "2026"
@@ -17256,7 +17256,7 @@
       "landing_weight": 0.1209,
       "n_landings_per_boat": 11.2681,
       "revenue": 0,
-      "catch": 4045.7055,
+      "catch": 4045.7364,
       "n_boats": 3796,
       "month": "March 2026",
       "year": "2026"
@@ -17278,7 +17278,7 @@
       "landing_weight": 0.7308,
       "n_landings_per_boat": 13.1767,
       "revenue": 0,
-      "catch": 22474.2052,
+      "catch": 22474.3513,
       "n_boats": 3796,
       "month": "March 2026",
       "year": "2026"
@@ -17300,7 +17300,7 @@
       "landing_weight": 0.2987,
       "n_landings_per_boat": 13.1767,
       "revenue": 0,
-      "catch": 9336.7562,
+      "catch": 9336.8187,
       "n_boats": 3796,
       "month": "March 2026",
       "year": "2026"
@@ -17322,7 +17322,7 @@
       "landing_weight": 0.1268,
       "n_landings_per_boat": 12.156,
       "revenue": 0,
-      "catch": 3867.4969,
+      "catch": 3867.5097,
       "n_boats": 3796,
       "month": "March 2026",
       "year": "2026"
@@ -17333,7 +17333,7 @@
       "landing_weight": 7.4798,
       "n_landings_per_boat": 12.6587,
       "revenue": 0,
-      "catch": 234201.586,
+      "catch": 234201.6058,
       "n_boats": 3796,
       "month": "March 2026",
       "year": "2026"
@@ -17344,7 +17344,7 @@
       "landing_weight": 0.2638,
       "n_landings_per_boat": 10.4139,
       "revenue": 0,
-      "catch": 5280.2934,
+      "catch": 5280.3264,
       "n_boats": 3796,
       "month": "March 2026",
       "year": "2026"
@@ -17366,7 +17366,7 @@
       "landing_weight": 0.8015,
       "n_landings_per_boat": 12.156,
       "revenue": 0,
-      "catch": 46527.7104,
+      "catch": 46527.7378,
       "n_boats": 3796,
       "month": "March 2026",
       "year": "2026"
@@ -17377,7 +17377,7 @@
       "landing_weight": 0.0952,
       "n_landings_per_boat": 11.7323,
       "revenue": 0,
-      "catch": 2977.2568,
+      "catch": 2977.2703,
       "n_boats": 3796,
       "month": "March 2026",
       "year": "2026"
@@ -17399,7 +17399,7 @@
       "landing_weight": 0.7904,
       "n_landings_per_boat": 12.156,
       "revenue": 0,
-      "catch": 30265.4089,
+      "catch": 30265.4132,
       "n_boats": 3796,
       "month": "March 2026",
       "year": "2026"
@@ -17410,7 +17410,7 @@
       "landing_weight": 0.7028,
       "n_landings_per_boat": 12.156,
       "revenue": 0,
-      "catch": 11345.0076,
+      "catch": 11345.0108,
       "n_boats": 3796,
       "month": "March 2026",
       "year": "2026"
@@ -17421,7 +17421,7 @@
       "landing_weight": 1.23,
       "n_landings_per_boat": 12.156,
       "revenue": 0,
-      "catch": 66042.1326,
+      "catch": 66042.1429,
       "n_boats": 3796,
       "month": "March 2026",
       "year": "2026"
@@ -17443,7 +17443,7 @@
       "landing_weight": 0.7872,
       "n_landings_per_boat": 10.9318,
       "revenue": 0,
-      "catch": 38873.8567,
+      "catch": 38873.8571,
       "n_boats": 3796,
       "month": "April 2026",
       "year": "2026"
@@ -17454,7 +17454,7 @@
       "landing_weight": 1.0361,
       "n_landings_per_boat": 11.9658,
       "revenue": 0,
-      "catch": 34088.767,
+      "catch": 34088.9214,
       "n_boats": 3796,
       "month": "April 2026",
       "year": "2026"
@@ -17476,7 +17476,7 @@
       "landing_weight": 0.2506,
       "n_landings_per_boat": 11.9658,
       "revenue": 0,
-      "catch": 7916.0518,
+      "catch": 7916.0932,
       "n_boats": 3796,
       "month": "April 2026",
       "year": "2026"
@@ -17498,7 +17498,7 @@
       "landing_weight": 0.1622,
       "n_landings_per_boat": 10.9318,
       "revenue": 0,
-      "catch": 5966.0826,
+      "catch": 5966.0916,
       "n_boats": 3796,
       "month": "April 2026",
       "year": "2026"
@@ -17520,7 +17520,7 @@
       "landing_weight": 0.1123,
       "n_landings_per_boat": 10.4945,
       "revenue": 0,
-      "catch": 2422.5698,
+      "catch": 2422.5812,
       "n_boats": 3796,
       "month": "April 2026",
       "year": "2026"
@@ -17542,7 +17542,7 @@
       "landing_weight": 0.4911,
       "n_landings_per_boat": 10.9318,
       "revenue": 0,
-      "catch": 17699.8079,
+      "catch": 17699.8329,
       "n_boats": 3796,
       "month": "April 2026",
       "year": "2026"
@@ -17553,7 +17553,7 @@
       "landing_weight": 0.1419,
       "n_landings_per_boat": 10.8092,
       "revenue": 0,
-      "catch": 4389.8176,
+      "catch": 4389.8286,
       "n_boats": 3796,
       "month": "April 2026",
       "year": "2026"
@@ -17562,7 +17562,7 @@
       "date_bin_start": "2026-04-01",
       "grouped_taxa": "RAX",
       "landing_weight": 0.0992,
-      "n_landings_per_boat": 11.2452,
+      "n_landings_per_boat": 11.2453,
       "revenue": 0,
       "catch": 4252.7432,
       "n_boats": 3796,
@@ -17586,7 +17586,7 @@
       "landing_weight": 0.5759,
       "n_landings_per_boat": 10.9318,
       "revenue": 0,
-      "catch": 8728.3873,
+      "catch": 8728.3877,
       "n_boats": 3796,
       "month": "April 2026",
       "year": "2026"
@@ -17597,7 +17597,7 @@
       "landing_weight": 1.0466,
       "n_landings_per_boat": 10.9318,
       "revenue": 0,
-      "catch": 53551.4381,
+      "catch": 53551.4581,
       "n_boats": 3796,
       "month": "April 2026",
       "year": "2026"
@@ -17630,7 +17630,7 @@
       "landing_weight": 0.5907,
       "n_landings_per_boat": 11.6323,
       "revenue": 0,
-      "catch": 18773.4731,
+      "catch": 18773.5104,
       "n_boats": 3796,
       "month": "May 2026",
       "year": "2026"
@@ -17652,7 +17652,7 @@
       "landing_weight": 0.2605,
       "n_landings_per_boat": 11.6323,
       "revenue": 0,
-      "catch": 7685.8826,
+      "catch": 7685.9005,
       "n_boats": 3796,
       "month": "May 2026",
       "year": "2026"
@@ -17674,7 +17674,7 @@
       "landing_weight": 0.1067,
       "n_landings_per_boat": 10.5456,
       "revenue": 0,
-      "catch": 3848.3711,
+      "catch": 3848.372,
       "n_boats": 3796,
       "month": "May 2026",
       "year": "2026"
@@ -17696,7 +17696,7 @@
       "landing_weight": 0.7823,
       "n_landings_per_boat": 10.8578,
       "revenue": 0,
-      "catch": 17095.4201,
+      "catch": 17095.4229,
       "n_boats": 3796,
       "month": "May 2026",
       "year": "2026"
@@ -17718,7 +17718,7 @@
       "landing_weight": 0.5812,
       "n_landings_per_boat": 10.5456,
       "revenue": 0,
-      "catch": 16247.3256,
+      "catch": 16247.3362,
       "n_boats": 3796,
       "month": "May 2026",
       "year": "2026"
@@ -17729,7 +17729,7 @@
       "landing_weight": 0.1523,
       "n_landings_per_boat": 10.3604,
       "revenue": 0,
-      "catch": 4698.5697,
+      "catch": 4698.5772,
       "n_boats": 3796,
       "month": "May 2026",
       "year": "2026"
@@ -17751,7 +17751,7 @@
       "landing_weight": 1.0657,
       "n_landings_per_boat": 10.5456,
       "revenue": 0,
-      "catch": 31588.7283,
+      "catch": 31588.7629,
       "n_boats": 3796,
       "month": "May 2026",
       "year": "2026"
@@ -17773,7 +17773,7 @@
       "landing_weight": 0.6538,
       "n_landings_per_boat": 10.5456,
       "revenue": 0,
-      "catch": 21387.3858,
+      "catch": 21387.4001,
       "n_boats": 3796,
       "month": "May 2026",
       "year": "2026"
@@ -17806,7 +17806,7 @@
       "landing_weight": 0.4265,
       "n_landings_per_boat": 11.5628,
       "revenue": 0,
-      "catch": 13736.4369,
+      "catch": 13736.5235,
       "n_boats": 3796,
       "month": "June 2026",
       "year": "2026"
@@ -17828,7 +17828,7 @@
       "landing_weight": 0.289,
       "n_landings_per_boat": 11.5628,
       "revenue": 0,
-      "catch": 9464.1992,
+      "catch": 9464.2561,
       "n_boats": 3796,
       "month": "June 2026",
       "year": "2026"
@@ -17894,7 +17894,7 @@
       "landing_weight": 0.435,
       "n_landings_per_boat": 10.4908,
       "revenue": 0,
-      "catch": 12710.0923,
+      "catch": 12710.1296,
       "n_boats": 3796,
       "month": "June 2026",
       "year": "2026"
@@ -17905,7 +17905,7 @@
       "landing_weight": 0.1264,
       "n_landings_per_boat": 10.5129,
       "revenue": 0,
-      "catch": 4034.3251,
+      "catch": 4034.3482,
       "n_boats": 3796,
       "month": "June 2026",
       "year": "2026"
@@ -17927,7 +17927,7 @@
       "landing_weight": 0.9809,
       "n_landings_per_boat": 10.4908,
       "revenue": 0,
-      "catch": 40478.6316,
+      "catch": 40478.6707,
       "n_boats": 3796,
       "month": "June 2026",
       "year": "2026"
@@ -17938,7 +17938,7 @@
       "landing_weight": 0.5638,
       "n_landings_per_boat": 10.4908,
       "revenue": 0,
-      "catch": 10318.4548,
+      "catch": 10318.4553,
       "n_boats": 3796,
       "month": "June 2026",
       "year": "2026"
@@ -17949,7 +17949,7 @@
       "landing_weight": 0.745,
       "n_landings_per_boat": 10.4908,
       "revenue": 0,
-      "catch": 27727.2995,
+      "catch": 27727.3326,
       "n_boats": 3796,
       "month": "June 2026",
       "year": "2026"
@@ -17971,7 +17971,7 @@
       "landing_weight": 0.5317,
       "n_landings_per_boat": 10.9059,
       "revenue": 0,
-      "catch": 13948.6354,
+      "catch": 13948.6362,
       "n_boats": 3796,
       "month": "July 2026",
       "year": "2026"
@@ -17982,7 +17982,7 @@
       "landing_weight": 0.2392,
       "n_landings_per_boat": 11.986,
       "revenue": 0,
-      "catch": 7318.718,
+      "catch": 7318.7701,
       "n_boats": 3796,
       "month": "July 2026",
       "year": "2026"
@@ -18004,7 +18004,7 @@
       "landing_weight": 0.3263,
       "n_landings_per_boat": 11.986,
       "revenue": 0,
-      "catch": 10286.9843,
+      "catch": 10287.0501,
       "n_boats": 3796,
       "month": "July 2026",
       "year": "2026"
@@ -18026,7 +18026,7 @@
       "landing_weight": 0.0769,
       "n_landings_per_boat": 10.9059,
       "revenue": 0,
-      "catch": 4573.5948,
+      "catch": 4573.5951,
       "n_boats": 3796,
       "month": "July 2026",
       "year": "2026"
@@ -18037,7 +18037,7 @@
       "landing_weight": 1.4523,
       "n_landings_per_boat": 11.4108,
       "revenue": 0,
-      "catch": 63243.1008,
+      "catch": 63243.1011,
       "n_boats": 3796,
       "month": "July 2026",
       "year": "2026"
@@ -18048,7 +18048,7 @@
       "landing_weight": 0.5936,
       "n_landings_per_boat": 11.2744,
       "revenue": 0,
-      "catch": 15782.9252,
+      "catch": 15782.9254,
       "n_boats": 3796,
       "month": "July 2026",
       "year": "2026"
@@ -18070,7 +18070,7 @@
       "landing_weight": 0.7165,
       "n_landings_per_boat": 10.9059,
       "revenue": 0,
-      "catch": 41064.7203,
+      "catch": 41064.7757,
       "n_boats": 3796,
       "month": "July 2026",
       "year": "2026"
@@ -18081,7 +18081,7 @@
       "landing_weight": 0.1434,
       "n_landings_per_boat": 10.8411,
       "revenue": 0,
-      "catch": 4378.1537,
+      "catch": 4378.1806,
       "n_boats": 3796,
       "month": "July 2026",
       "year": "2026"
@@ -18103,7 +18103,7 @@
       "landing_weight": 0.9552,
       "n_landings_per_boat": 10.9059,
       "revenue": 0,
-      "catch": 36184.8506,
+      "catch": 36184.8831,
       "n_boats": 3796,
       "month": "July 2026",
       "year": "2026"
@@ -18114,7 +18114,7 @@
       "landing_weight": 0.6473,
       "n_landings_per_boat": 10.9059,
       "revenue": 0,
-      "catch": 11467.372,
+      "catch": 11467.3739,
       "n_boats": 3796,
       "month": "July 2026",
       "year": "2026"
@@ -18125,7 +18125,7 @@
       "landing_weight": 0.6718,
       "n_landings_per_boat": 10.9059,
       "revenue": 0,
-      "catch": 34258.0998,
+      "catch": 34258.1371,
       "n_boats": 3796,
       "month": "July 2026",
       "year": "2026"
@@ -18147,7 +18147,7 @@
       "landing_weight": 1.4173,
       "n_landings_per_boat": 10.796,
       "revenue": 0,
-      "catch": 23171.3728,
+      "catch": 23171.3727,
       "n_boats": 3796,
       "month": "August 2026",
       "year": "2026"
@@ -18158,7 +18158,7 @@
       "landing_weight": 0.3279,
       "n_landings_per_boat": 11.915,
       "revenue": 0,
-      "catch": 10011.7549,
+      "catch": 10011.7491,
       "n_boats": 3796,
       "month": "August 2026",
       "year": "2026"
@@ -18180,7 +18180,7 @@
       "landing_weight": 0.3964,
       "n_landings_per_boat": 11.915,
       "revenue": 0,
-      "catch": 12513.8698,
+      "catch": 12513.861,
       "n_boats": 3796,
       "month": "August 2026",
       "year": "2026"
@@ -18202,7 +18202,7 @@
       "landing_weight": 0.0858,
       "n_landings_per_boat": 10.796,
       "revenue": 0,
-      "catch": 2445.3352,
+      "catch": 2445.3351,
       "n_boats": 3796,
       "month": "August 2026",
       "year": "2026"
@@ -18246,7 +18246,7 @@
       "landing_weight": 0.7683,
       "n_landings_per_boat": 10.796,
       "revenue": 0,
-      "catch": 21137.1603,
+      "catch": 21137.1517,
       "n_boats": 3796,
       "month": "August 2026",
       "year": "2026"
@@ -18257,7 +18257,7 @@
       "landing_weight": 0.1383,
       "n_landings_per_boat": 10.8411,
       "revenue": 0,
-      "catch": 4423.9158,
+      "catch": 4423.9126,
       "n_boats": 3796,
       "month": "August 2026",
       "year": "2026"
@@ -18279,7 +18279,7 @@
       "landing_weight": 1.3391,
       "n_landings_per_boat": 10.796,
       "revenue": 0,
-      "catch": 42630.6425,
+      "catch": 42630.6359,
       "n_boats": 3796,
       "month": "August 2026",
       "year": "2026"
@@ -18301,7 +18301,7 @@
       "landing_weight": 2.7346,
       "n_landings_per_boat": 10.796,
       "revenue": 0,
-      "catch": 124767.9622,
+      "catch": 124767.9608,
       "n_boats": 3796,
       "month": "August 2026",
       "year": "2026"
@@ -18323,7 +18323,7 @@
       "landing_weight": 1.5969,
       "n_landings_per_boat": 10.3462,
       "revenue": 0,
-      "catch": 24851.4537,
+      "catch": 24851.4536,
       "n_boats": 3796,
       "month": "September 2026",
       "year": "2026"
@@ -18334,7 +18334,7 @@
       "landing_weight": 0.2285,
       "n_landings_per_boat": 11.6505,
       "revenue": 0,
-      "catch": 5095.4482,
+      "catch": 5095.4384,
       "n_boats": 3796,
       "month": "September 2026",
       "year": "2026"
@@ -18356,7 +18356,7 @@
       "landing_weight": 0.4457,
       "n_landings_per_boat": 11.6505,
       "revenue": 0,
-      "catch": 10619.0202,
+      "catch": 10618.9957,
       "n_boats": 3796,
       "month": "September 2026",
       "year": "2026"
@@ -18378,7 +18378,7 @@
       "landing_weight": 0.0914,
       "n_landings_per_boat": 10.3462,
       "revenue": 0,
-      "catch": 2567.7859,
+      "catch": 2567.7842,
       "n_boats": 3796,
       "month": "September 2026",
       "year": "2026"
@@ -18400,7 +18400,7 @@
       "landing_weight": 0.0809,
       "n_landings_per_boat": 11.1716,
       "revenue": 0,
-      "catch": 919.1923,
+      "catch": 919.1918,
       "n_boats": 3796,
       "month": "September 2026",
       "year": "2026"
@@ -18422,7 +18422,7 @@
       "landing_weight": 0.6208,
       "n_landings_per_boat": 10.3462,
       "revenue": 0,
-      "catch": 13183.5388,
+      "catch": 13183.5258,
       "n_boats": 3796,
       "month": "September 2026",
       "year": "2026"
@@ -18433,7 +18433,7 @@
       "landing_weight": 0.0936,
       "n_landings_per_boat": 10.6456,
       "revenue": 0,
-      "catch": 2326.9816,
+      "catch": 2326.9764,
       "n_boats": 3796,
       "month": "September 2026",
       "year": "2026"
@@ -18455,7 +18455,7 @@
       "landing_weight": 1.1141,
       "n_landings_per_boat": 10.3462,
       "revenue": 0,
-      "catch": 34508.8371,
+      "catch": 34508.8146,
       "n_boats": 3796,
       "month": "September 2026",
       "year": "2026"
@@ -18477,7 +18477,7 @@
       "landing_weight": 7.1641,
       "n_landings_per_boat": 10.3462,
       "revenue": 0,
-      "catch": 320826.9872,
+      "catch": 320826.9839,
       "n_boats": 3796,
       "month": "September 2026",
       "year": "2026"
@@ -18499,7 +18499,7 @@
       "landing_weight": 1.5547,
       "n_landings_per_boat": 11.3373,
       "revenue": 0,
-      "catch": 26050.336,
+      "catch": 26050.3359,
       "n_boats": 3796,
       "month": "October 2026",
       "year": "2026"
@@ -18510,7 +18510,7 @@
       "landing_weight": 0.3966,
       "n_landings_per_boat": 12.62,
       "revenue": 0,
-      "catch": 15496.5911,
+      "catch": 15496.5895,
       "n_boats": 3796,
       "month": "October 2026",
       "year": "2026"
@@ -18532,7 +18532,7 @@
       "landing_weight": 0.3953,
       "n_landings_per_boat": 12.62,
       "revenue": 0,
-      "catch": 11513.3538,
+      "catch": 11513.3496,
       "n_boats": 3796,
       "month": "October 2026",
       "year": "2026"
@@ -18554,7 +18554,7 @@
       "landing_weight": 0.1551,
       "n_landings_per_boat": 11.3373,
       "revenue": 0,
-      "catch": 5302.9364,
+      "catch": 5302.9356,
       "n_boats": 3796,
       "month": "October 2026",
       "year": "2026"
@@ -18565,7 +18565,7 @@
       "landing_weight": 0.5132,
       "n_landings_per_boat": 11.9751,
       "revenue": 0,
-      "catch": 21343.0826,
+      "catch": 21343.0825,
       "n_boats": 3796,
       "month": "October 2026",
       "year": "2026"
@@ -18576,7 +18576,7 @@
       "landing_weight": 0.0969,
       "n_landings_per_boat": 11.7858,
       "revenue": 0,
-      "catch": 1159.0993,
+      "catch": 1159.0991,
       "n_boats": 3796,
       "month": "October 2026",
       "year": "2026"
@@ -18598,7 +18598,7 @@
       "landing_weight": 0.6528,
       "n_landings_per_boat": 11.3373,
       "revenue": 0,
-      "catch": 23609.5597,
+      "catch": 23609.5564,
       "n_boats": 3796,
       "month": "October 2026",
       "year": "2026"
@@ -18609,7 +18609,7 @@
       "landing_weight": 0.1082,
       "n_landings_per_boat": 11.8608,
       "revenue": 0,
-      "catch": 3343.5285,
+      "catch": 3343.5274,
       "n_boats": 3796,
       "month": "October 2026",
       "year": "2026"
@@ -18631,7 +18631,7 @@
       "landing_weight": 1.3479,
       "n_landings_per_boat": 11.3373,
       "revenue": 0,
-      "catch": 42167.0426,
+      "catch": 42167.0386,
       "n_boats": 3796,
       "month": "October 2026",
       "year": "2026"
@@ -18642,7 +18642,7 @@
       "landing_weight": 0.6431,
       "n_landings_per_boat": 11.3373,
       "revenue": 0,
-      "catch": 7965.8635,
+      "catch": 7965.8634,
       "n_boats": 3796,
       "month": "October 2026",
       "year": "2026"
@@ -18653,7 +18653,7 @@
       "landing_weight": 2.2714,
       "n_landings_per_boat": 11.3373,
       "revenue": 0,
-      "catch": 99492.2265,
+      "catch": 99492.2248,
       "n_boats": 3796,
       "month": "October 2026",
       "year": "2026"
@@ -18664,7 +18664,7 @@
       "landing_weight": 0.0932,
       "n_landings_per_boat": 10.1447,
       "revenue": 0,
-      "catch": 3809.5511,
+      "catch": 3809.551,
       "n_boats": 3796,
       "month": "November 2026",
       "year": "2026"
@@ -18675,7 +18675,7 @@
       "landing_weight": 1.1812,
       "n_landings_per_boat": 10.2138,
       "revenue": 0,
-      "catch": 22952.0121,
+      "catch": 22952.0119,
       "n_boats": 3796,
       "month": "November 2026",
       "year": "2026"
@@ -18686,7 +18686,7 @@
       "landing_weight": 0.3006,
       "n_landings_per_boat": 11.4132,
       "revenue": 0,
-      "catch": 10152.0358,
+      "catch": 10152.0276,
       "n_boats": 3796,
       "month": "November 2026",
       "year": "2026"
@@ -18708,7 +18708,7 @@
       "landing_weight": 0.364,
       "n_landings_per_boat": 11.4132,
       "revenue": 0,
-      "catch": 10310.246,
+      "catch": 10310.2246,
       "n_boats": 3796,
       "month": "November 2026",
       "year": "2026"
@@ -18730,7 +18730,7 @@
       "landing_weight": 0.2556,
       "n_landings_per_boat": 10.2138,
       "revenue": 0,
-      "catch": 8507.6582,
+      "catch": 8507.6489,
       "n_boats": 3796,
       "month": "November 2026",
       "year": "2026"
@@ -18752,7 +18752,7 @@
       "landing_weight": 0.4138,
       "n_landings_per_boat": 11.914,
       "revenue": 0,
-      "catch": 8771.6346,
+      "catch": 8771.6336,
       "n_boats": 3796,
       "month": "November 2026",
       "year": "2026"
@@ -18774,7 +18774,7 @@
       "landing_weight": 0.7812,
       "n_landings_per_boat": 10.2138,
       "revenue": 0,
-      "catch": 27599.889,
+      "catch": 27599.8749,
       "n_boats": 3796,
       "month": "November 2026",
       "year": "2026"
@@ -18785,7 +18785,7 @@
       "landing_weight": 0.086,
       "n_landings_per_boat": 10.8285,
       "revenue": 0,
-      "catch": 2980.0861,
+      "catch": 2980.0842,
       "n_boats": 3796,
       "month": "November 2026",
       "year": "2026"
@@ -18807,7 +18807,7 @@
       "landing_weight": 1.3534,
       "n_landings_per_boat": 10.2138,
       "revenue": 0,
-      "catch": 48318.0786,
+      "catch": 48318.061,
       "n_boats": 3796,
       "month": "November 2026",
       "year": "2026"
@@ -18818,7 +18818,7 @@
       "landing_weight": 0.9377,
       "n_landings_per_boat": 10.2138,
       "revenue": 0,
-      "catch": 18830.8362,
+      "catch": 18830.834,
       "n_boats": 3796,
       "month": "November 2026",
       "year": "2026"
@@ -18829,7 +18829,7 @@
       "landing_weight": 0.8387,
       "n_landings_per_boat": 10.2138,
       "revenue": 0,
-      "catch": 24792.6447,
+      "catch": 24792.6353,
       "n_boats": 3796,
       "month": "November 2026",
       "year": "2026"
@@ -18838,9 +18838,9 @@
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "BEN",
       "landing_weight": 0.0954,
-      "n_landings_per_boat": 2.4351,
+      "n_landings_per_boat": 3.1335,
       "revenue": 0,
-      "catch": 748.4919,
+      "catch": 962.3467,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18849,9 +18849,9 @@
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "CGX",
       "landing_weight": 1.5828,
-      "n_landings_per_boat": 2.496,
+      "n_landings_per_boat": 3.2116,
       "revenue": 0,
-      "catch": 7438.679,
+      "catch": 9564.0158,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18859,10 +18859,10 @@
     {
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "CJX",
-      "landing_weight": 0.3008,
-      "n_landings_per_boat": 2.7525,
+      "landing_weight": 0.2958,
+      "n_landings_per_boat": 3.5418,
       "revenue": 0,
-      "catch": 2035.1128,
+      "catch": 2591.2627,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18871,9 +18871,9 @@
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "CLP",
       "landing_weight": 2.6764,
-      "n_landings_per_boat": 2.496,
+      "n_landings_per_boat": 3.2116,
       "revenue": 0,
-      "catch": 24040.0379,
+      "catch": 30908.6202,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18881,10 +18881,10 @@
     {
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "EMP",
-      "landing_weight": 0.3583,
-      "n_landings_per_boat": 2.7525,
+      "landing_weight": 0.3504,
+      "n_landings_per_boat": 3.5418,
       "revenue": 0,
-      "catch": 2486.4538,
+      "catch": 3159.9667,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18893,9 +18893,9 @@
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "FLY",
       "landing_weight": 0.7448,
-      "n_landings_per_boat": 2.658,
+      "n_landings_per_boat": 3.4201,
       "revenue": 0,
-      "catch": 12714.0586,
+      "catch": 16346.6468,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18903,10 +18903,10 @@
     {
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "GPX",
-      "landing_weight": 0.4309,
-      "n_landings_per_boat": 2.496,
+      "landing_weight": 0.4138,
+      "n_landings_per_boat": 3.2116,
       "revenue": 0,
-      "catch": 3311.6588,
+      "catch": 4112.3374,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18915,9 +18915,9 @@
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "GZP",
       "landing_weight": 0.8512,
-      "n_landings_per_boat": 2.658,
+      "n_landings_per_boat": 3.4201,
       "revenue": 0,
-      "catch": 8554.5609,
+      "catch": 10998.7212,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18925,10 +18925,10 @@
     {
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "LWX",
-      "landing_weight": 0.3248,
-      "n_landings_per_boat": 2.649,
+      "landing_weight": 0.3226,
+      "n_landings_per_boat": 3.4101,
       "revenue": 0,
-      "catch": 1334.1224,
+      "catch": 1702.9544,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18937,9 +18937,9 @@
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "MOO",
       "landing_weight": 1.0295,
-      "n_landings_per_boat": 2.5591,
+      "n_landings_per_boat": 3.2903,
       "revenue": 0,
-      "catch": 6487.0481,
+      "catch": 8340.4904,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18947,10 +18947,10 @@
     {
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "MZZ",
-      "landing_weight": 0.7013,
-      "n_landings_per_boat": 2.496,
+      "landing_weight": 0.7519,
+      "n_landings_per_boat": 3.2116,
       "revenue": 0,
-      "catch": 4765.0637,
+      "catch": 6666.8557,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18958,10 +18958,10 @@
     {
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "PWT",
-      "landing_weight": 0.033,
-      "n_landings_per_boat": 2.6073,
+      "landing_weight": 0.0391,
+      "n_landings_per_boat": 3.3551,
       "revenue": 0,
-      "catch": 273.5372,
+      "catch": 403.9773,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18970,9 +18970,9 @@
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "RAX",
       "landing_weight": 0.1683,
-      "n_landings_per_boat": 2.5671,
+      "n_landings_per_boat": 3.3033,
       "revenue": 0,
-      "catch": 1209.8657,
+      "catch": 1555.5416,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18980,10 +18980,10 @@
     {
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "SDX",
-      "landing_weight": 1.4779,
-      "n_landings_per_boat": 2.496,
+      "landing_weight": 1.4662,
+      "n_landings_per_boat": 3.2116,
       "revenue": 0,
-      "catch": 9859.7187,
+      "catch": 12565.9368,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -18991,10 +18991,10 @@
     {
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "SNA",
-      "landing_weight": 1.0169,
-      "n_landings_per_boat": 2.496,
+      "landing_weight": 1.008,
+      "n_landings_per_boat": 3.2116,
       "revenue": 0,
-      "catch": 6614.088,
+      "catch": 8420.2807,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -19002,10 +19002,10 @@
     {
       "date_bin_start": "2026-12-01",
       "grouped_taxa": "TUN",
-      "landing_weight": 1.388,
-      "n_landings_per_boat": 2.496,
+      "landing_weight": 1.378,
+      "n_landings_per_boat": 3.2116,
       "revenue": 0,
-      "catch": 13898.9976,
+      "catch": 17775.5653,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -19016,9 +19016,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "BEN",
       "landing_weight": 0.0422,
-      "n_landings_per_boat": 130.771,
+      "n_landings_per_boat": 130.7707,
       "revenue": 0,
-      "catch": 31253.954,
+      "catch": 31253.8667,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19026,9 +19026,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "CGX",
       "landing_weight": 1.1217,
-      "n_landings_per_boat": 136.2745,
+      "n_landings_per_boat": 136.2743,
       "revenue": 0,
-      "catch": 257167.0674,
+      "catch": 257167.0669,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19036,9 +19036,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "CJX",
       "landing_weight": 0.2952,
-      "n_landings_per_boat": 150.1988,
+      "n_landings_per_boat": 150.1985,
       "revenue": 0,
-      "catch": 159582.5654,
+      "catch": 159575.237,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19046,7 +19046,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "CLP",
       "landing_weight": 1.9562,
-      "n_landings_per_boat": 136.2745,
+      "n_landings_per_boat": 136.2743,
       "revenue": 0,
       "catch": 988364.501,
       "n_boats": 3796,
@@ -19056,9 +19056,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "EMP",
       "landing_weight": 0.0765,
-      "n_landings_per_boat": 150.1988,
+      "n_landings_per_boat": 150.1985,
       "revenue": 0,
-      "catch": 57800.5275,
+      "catch": 57800.3802,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19066,7 +19066,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "FLY",
       "landing_weight": 0.4977,
-      "n_landings_per_boat": 143.989,
+      "n_landings_per_boat": 143.9887,
       "revenue": 0,
       "catch": 542271.538,
       "n_boats": 3796,
@@ -19076,9 +19076,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "GPX",
       "landing_weight": 0.0683,
-      "n_landings_per_boat": 136.2745,
+      "n_landings_per_boat": 136.2743,
       "revenue": 0,
-      "catch": 28998.6391,
+      "catch": 28998.6193,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19086,9 +19086,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "GZP",
       "landing_weight": 0.6128,
-      "n_landings_per_boat": 143.989,
+      "n_landings_per_boat": 143.9887,
       "revenue": 0,
-      "catch": 229172.0563,
+      "catch": 229171.3095,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19096,9 +19096,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "LWX",
       "landing_weight": 0.0896,
-      "n_landings_per_boat": 133.769,
+      "n_landings_per_boat": 133.7686,
       "revenue": 0,
-      "catch": 14459.5435,
+      "catch": 14459.5433,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19116,9 +19116,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "MZZ",
       "landing_weight": 0.6214,
-      "n_landings_per_boat": 136.2745,
+      "n_landings_per_boat": 136.2743,
       "revenue": 0,
-      "catch": 431395.6273,
+      "catch": 431377.0389,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19126,9 +19126,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "PWT",
       "landing_weight": 0.0507,
-      "n_landings_per_boat": 138.7065,
+      "n_landings_per_boat": 138.7063,
       "revenue": 0,
-      "catch": 26359.2625,
+      "catch": 26358.309,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19136,9 +19136,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "RAX",
       "landing_weight": 0.2349,
-      "n_landings_per_boat": 141.2184,
+      "n_landings_per_boat": 141.2182,
       "revenue": 0,
-      "catch": 149494.2268,
+      "catch": 149494.1973,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19146,9 +19146,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "SDX",
       "landing_weight": 1.397,
-      "n_landings_per_boat": 136.2745,
+      "n_landings_per_boat": 136.2743,
       "revenue": 0,
-      "catch": 800903.0244,
+      "catch": 800901.3885,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19156,9 +19156,9 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "SNA",
       "landing_weight": 0.6148,
-      "n_landings_per_boat": 136.2745,
+      "n_landings_per_boat": 136.2743,
       "revenue": 0,
-      "catch": 124319.0949,
+      "catch": 124318.9904,
       "n_boats": 3796,
       "year": "2018"
     },
@@ -19166,7 +19166,7 @@
       "date_bin_start": "2018-01-01",
       "grouped_taxa": "TUN",
       "landing_weight": 0.5403,
-      "n_landings_per_boat": 136.2745,
+      "n_landings_per_boat": 136.2743,
       "revenue": 0,
       "catch": 216431.9848,
       "n_boats": 3796,
@@ -19978,7 +19978,7 @@
       "landing_weight": 0.2753,
       "n_landings_per_boat": 123.9253,
       "revenue": 0,
-      "catch": 112835.0835,
+      "catch": 112834.1939,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -19988,7 +19988,7 @@
       "landing_weight": 1.1226,
       "n_landings_per_boat": 132.2803,
       "revenue": 0,
-      "catch": 388826.0306,
+      "catch": 388826.0392,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -19996,9 +19996,9 @@
       "date_bin_start": "2024-01-01",
       "grouped_taxa": "CJX",
       "landing_weight": 0.6392,
-      "n_landings_per_boat": 145.856,
+      "n_landings_per_boat": 145.8561,
       "revenue": 0,
-      "catch": 250191.003,
+      "catch": 250191.2929,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20008,7 +20008,7 @@
       "landing_weight": 2.9796,
       "n_landings_per_boat": 132.2803,
       "revenue": 0,
-      "catch": 1618217.9648,
+      "catch": 1618217.9649,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20016,9 +20016,9 @@
       "date_bin_start": "2024-01-01",
       "grouped_taxa": "EMP",
       "landing_weight": 0.2124,
-      "n_landings_per_boat": 145.856,
+      "n_landings_per_boat": 145.8561,
       "revenue": 0,
-      "catch": 83661.2549,
+      "catch": 83661.4365,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20028,7 +20028,7 @@
       "landing_weight": 0.747,
       "n_landings_per_boat": 139.6386,
       "revenue": 0,
-      "catch": 679717.6417,
+      "catch": 679717.5905,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20038,7 +20038,7 @@
       "landing_weight": 0.1768,
       "n_landings_per_boat": 132.2803,
       "revenue": 0,
-      "catch": 68270.0449,
+      "catch": 68270.0034,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20048,7 +20048,7 @@
       "landing_weight": 1.3368,
       "n_landings_per_boat": 139.6386,
       "revenue": 0,
-      "catch": 715406.1523,
+      "catch": 715405.8954,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20058,7 +20058,7 @@
       "landing_weight": 0.3732,
       "n_landings_per_boat": 129.5091,
       "revenue": 0,
-      "catch": 102759.8284,
+      "catch": 102759.8683,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20078,7 +20078,7 @@
       "landing_weight": 0.6328,
       "n_landings_per_boat": 132.2803,
       "revenue": 0,
-      "catch": 260110.6865,
+      "catch": 260111.0974,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20088,7 +20088,7 @@
       "landing_weight": 0.1525,
       "n_landings_per_boat": 131.1839,
       "revenue": 0,
-      "catch": 56990.2799,
+      "catch": 56990.4644,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20108,7 +20108,7 @@
       "landing_weight": 0.9617,
       "n_landings_per_boat": 132.2803,
       "revenue": 0,
-      "catch": 290582.4154,
+      "catch": 290582.4706,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20118,7 +20118,7 @@
       "landing_weight": 0.8291,
       "n_landings_per_boat": 132.2803,
       "revenue": 0,
-      "catch": 180428.3793,
+      "catch": 180428.3882,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20128,7 +20128,7 @@
       "landing_weight": 2.09,
       "n_landings_per_boat": 132.2803,
       "revenue": 0,
-      "catch": 1273697.3251,
+      "catch": 1273697.5749,
       "n_boats": 3796,
       "year": "2024"
     },
@@ -20138,7 +20138,7 @@
       "landing_weight": 0.1827,
       "n_landings_per_boat": 121.2232,
       "revenue": 0,
-      "catch": 73414.5332,
+      "catch": 73414.56,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20148,7 +20148,7 @@
       "landing_weight": 1.1064,
       "n_landings_per_boat": 128.6128,
       "revenue": 0,
-      "catch": 319116.9847,
+      "catch": 319116.9829,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20158,7 +20158,7 @@
       "landing_weight": 0.7599,
       "n_landings_per_boat": 140.2,
       "revenue": 0,
-      "catch": 287991.3345,
+      "catch": 287990.7632,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20178,7 +20178,7 @@
       "landing_weight": 0.2794,
       "n_landings_per_boat": 140.2,
       "revenue": 0,
-      "catch": 112607.6421,
+      "catch": 112607.5689,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20188,7 +20188,7 @@
       "landing_weight": 0.5302,
       "n_landings_per_boat": 135.2617,
       "revenue": 0,
-      "catch": 517575.1551,
+      "catch": 517575.134,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20198,7 +20198,7 @@
       "landing_weight": 0.204,
       "n_landings_per_boat": 128.6128,
       "revenue": 0,
-      "catch": 99977.7284,
+      "catch": 99977.7598,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20208,7 +20208,7 @@
       "landing_weight": 1.4663,
       "n_landings_per_boat": 135.2617,
       "revenue": 0,
-      "catch": 871522.3641,
+      "catch": 871522.4,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20218,7 +20218,7 @@
       "landing_weight": 0.3394,
       "n_landings_per_boat": 126.3958,
       "revenue": 0,
-      "catch": 92963.8382,
+      "catch": 92963.8328,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20238,7 +20238,7 @@
       "landing_weight": 0.6211,
       "n_landings_per_boat": 128.6128,
       "revenue": 0,
-      "catch": 237400.0028,
+      "catch": 237399.972,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20248,7 +20248,7 @@
       "landing_weight": 0.1398,
       "n_landings_per_boat": 127.7981,
       "revenue": 0,
-      "catch": 58281.9988,
+      "catch": 58281.9629,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20268,7 +20268,7 @@
       "landing_weight": 0.9975,
       "n_landings_per_boat": 128.6128,
       "revenue": 0,
-      "catch": 391127.142,
+      "catch": 391127.2207,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20278,7 +20278,7 @@
       "landing_weight": 0.7972,
       "n_landings_per_boat": 128.6128,
       "revenue": 0,
-      "catch": 206549.0491,
+      "catch": 206549.0564,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20288,7 +20288,7 @@
       "landing_weight": 1.6239,
       "n_landings_per_boat": 128.6128,
       "revenue": 0,
-      "catch": 951356.5848,
+      "catch": 951356.7234,
       "n_boats": 3796,
       "year": "2025"
     },
@@ -20296,9 +20296,9 @@
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "BEN",
       "landing_weight": 0.072,
-      "n_landings_per_boat": 116.8077,
+      "n_landings_per_boat": 117.5061,
       "revenue": 0,
-      "catch": 28948.8115,
+      "catch": 29164.5337,
       "n_boats": 3796,
       "year": "2026"
     },
@@ -20306,19 +20306,19 @@
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "CGX",
       "landing_weight": 1.5482,
-      "n_landings_per_boat": 124.1401,
+      "n_landings_per_boat": 124.8557,
       "revenue": 0,
-      "catch": 331555.8557,
+      "catch": 333681.4293,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "CJX",
-      "landing_weight": 0.4851,
-      "n_landings_per_boat": 136.6868,
+      "landing_weight": 0.4847,
+      "n_landings_per_boat": 137.4761,
       "revenue": 0,
-      "catch": 179917.7262,
+      "catch": 180479.7671,
       "n_boats": 3796,
       "year": "2026"
     },
@@ -20326,19 +20326,19 @@
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "CLP",
       "landing_weight": 2.5755,
-      "n_landings_per_boat": 124.1401,
+      "n_landings_per_boat": 124.8557,
       "revenue": 0,
-      "catch": 1405945.4289,
+      "catch": 1412814.0183,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "EMP",
-      "landing_weight": 0.3256,
-      "n_landings_per_boat": 136.6868,
+      "landing_weight": 0.325,
+      "n_landings_per_boat": 137.4761,
       "revenue": 0,
-      "catch": 110267.6664,
+      "catch": 110944.1417,
       "n_boats": 3796,
       "year": "2026"
     },
@@ -20346,19 +20346,19 @@
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "FLY",
       "landing_weight": 0.3689,
-      "n_landings_per_boat": 130.5875,
+      "n_landings_per_boat": 131.3496,
       "revenue": 0,
-      "catch": 279188.8112,
+      "catch": 282821.4137,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "GPX",
-      "landing_weight": 0.1474,
-      "n_landings_per_boat": 124.1401,
+      "landing_weight": 0.146,
+      "n_landings_per_boat": 124.8557,
       "revenue": 0,
-      "catch": 50754.5915,
+      "catch": 51552.6498,
       "n_boats": 3796,
       "year": "2026"
     },
@@ -20366,19 +20366,19 @@
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "GZP",
       "landing_weight": 1.6371,
-      "n_landings_per_boat": 130.5875,
+      "n_landings_per_boat": 131.3496,
       "revenue": 0,
-      "catch": 756886.3769,
+      "catch": 759330.9761,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "LWX",
-      "landing_weight": 0.3182,
-      "n_landings_per_boat": 124.843,
+      "landing_weight": 0.318,
+      "n_landings_per_boat": 125.604,
       "revenue": 0,
-      "catch": 76578.8216,
+      "catch": 76948.7617,
       "n_boats": 3796,
       "year": "2026"
     },
@@ -20386,29 +20386,29 @@
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "MOO",
       "landing_weight": 2.5651,
-      "n_landings_per_boat": 133.8296,
+      "n_landings_per_boat": 134.5608,
       "revenue": 0,
-      "catch": 747229.1376,
+      "catch": 749082.58,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "MZZ",
-      "landing_weight": 0.6632,
-      "n_landings_per_boat": 124.1401,
+      "landing_weight": 0.6674,
+      "n_landings_per_boat": 124.8557,
       "revenue": 0,
-      "catch": 272930.5756,
+      "catch": 274822.7763,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "PWT",
-      "landing_weight": 0.1115,
-      "n_landings_per_boat": 123.1666,
+      "landing_weight": 0.112,
+      "n_landings_per_boat": 123.9144,
       "revenue": 0,
-      "catch": 40887.3942,
+      "catch": 41006.1101,
       "n_boats": 3796,
       "year": "2026"
     },
@@ -20416,39 +20416,39 @@
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "RAX",
       "landing_weight": 0.1351,
-      "n_landings_per_boat": 129.0988,
+      "n_landings_per_boat": 129.8349,
       "revenue": 0,
-      "catch": 50247.0574,
+      "catch": 50593.1381,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "SDX",
-      "landing_weight": 1.1197,
-      "n_landings_per_boat": 124.1401,
+      "landing_weight": 1.1187,
+      "n_landings_per_boat": 124.8557,
       "revenue": 0,
-      "catch": 432523.4915,
+      "catch": 435230.5014,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "SNA",
-      "landing_weight": 0.7181,
-      "n_landings_per_boat": 124.1401,
+      "landing_weight": 0.7174,
+      "n_landings_per_boat": 124.8557,
       "revenue": 0,
-      "catch": 140716.2259,
+      "catch": 142525.14,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "grouped_taxa": "TUN",
-      "landing_weight": 1.76,
-      "n_landings_per_boat": 124.1401,
+      "landing_weight": 1.7592,
+      "n_landings_per_boat": 124.8557,
       "revenue": 0,
-      "catch": 924199.8087,
+      "catch": 928080.5389,
       "n_boats": 3796,
       "year": "2026"
     }
