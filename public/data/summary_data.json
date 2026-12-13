@@ -16,11 +16,11 @@
   "estimated_tons": [
     {
       "fish_group": "Small pelagics",
-      "tons": 30231
+      "tons": 30257
     },
     {
       "fish_group": "Large pelagics",
-      "tons": 10689
+      "tons": 10694
     },
     {
       "fish_group": "Small demersals",
@@ -28,11 +28,11 @@
     },
     {
       "fish_group": "Large demersals",
-      "tons": 3145
+      "tons": 3148
     },
     {
       "fish_group": "Other",
-      "tons": 2942
+      "tons": 2943
     }
   ],
   "estimated_revenue": [
