@@ -2,11 +2,11 @@
   "n_surveys": [
     {
       "Area": "Atauro island",
-      "n": 37627
+      "n": 37673
     },
     {
       "Area": "North Coast",
-      "n": 33626
+      "n": 33634
     },
     {
       "Area": "South Coast",
@@ -16,33 +16,33 @@
   "estimated_tons": [
     {
       "fish_group": "Small pelagics",
-      "tons": 30257
+      "tons": 30307
     },
     {
       "fish_group": "Large pelagics",
-      "tons": 10694
+      "tons": 10697
     },
     {
       "fish_group": "Small demersals",
-      "tons": 3236
+      "tons": 3237
     },
     {
       "fish_group": "Large demersals",
-      "tons": 3148
+      "tons": 3151
     },
     {
       "fish_group": "Other",
-      "tons": 2943
+      "tons": 2950
     }
   ],
   "estimated_revenue": [
     {
       "Area": "Atauro island",
-      "Estimated revenue": 13650266
+      "Estimated revenue": 13652789
     },
     {
       "Area": "North Coast",
-      "Estimated revenue": 131765436
+      "Estimated revenue": 131724498
     },
     {
       "Area": "South Coast",
@@ -55,11 +55,11 @@
       "data": [
         {
           "x": "Spear Gun",
-          "y": 7.166
+          "y": 7.165
         },
         {
           "x": "Gill Net",
-          "y": 2.176
+          "y": 2.177
         },
         {
           "x": "Gleaning",
@@ -88,7 +88,7 @@
         },
         {
           "x": "Hand Line",
-          "y": 1.819
+          "y": 1.822
         },
         {
           "x": "Gill Net",
@@ -100,7 +100,7 @@
         },
         {
           "x": "Seine",
-          "y": 1.057
+          "y": 1.056
         }
       ]
     },
@@ -163,7 +163,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 1.329
+          "y": 1.328
         }
       ]
     },
@@ -200,15 +200,15 @@
         },
         {
           "x": "Hand Line",
-          "y": 8.965
+          "y": 8.97
         },
         {
           "x": "Long Line",
-          "y": 5.469
+          "y": 5.473
         },
         {
           "x": "Seine",
-          "y": 4.035
+          "y": 4.033
         },
         {
           "x": "Gill Net",
@@ -225,7 +225,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 5.743
+          "y": 5.744
         },
         {
           "x": "Hand Line",
@@ -304,7 +304,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 3.287
+          "y": 3.281
         }
       ]
     },
@@ -334,31 +334,31 @@
   "nutrients_per_catch": [
     {
       "nutrient_names": "Selenium",
-      "nut_rdi": 193.9435
+      "nut_rdi": 194.033
     },
     {
       "nutrient_names": "Protein",
-      "nut_rdi": 48.7618
+      "nut_rdi": 48.7832
     },
     {
       "nutrient_names": "Zinc",
-      "nut_rdi": 31.1432
+      "nut_rdi": 31.1601
     },
     {
       "nutrient_names": "Calcium",
-      "nut_rdi": 14.2712
+      "nut_rdi": 14.2779
     },
     {
       "nutrient_names": "Vitamin A",
-      "nut_rdi": 13.2834
+      "nut_rdi": 13.2886
     },
     {
       "nutrient_names": "Omega-3",
-      "nut_rdi": 8.6651
+      "nut_rdi": 8.6691
     },
     {
       "nutrient_names": "Iron",
-      "nut_rdi": 5.7789
+      "nut_rdi": 5.781
     }
   ],
   "nutrients_habitat": [
@@ -420,7 +420,7 @@
         },
         {
           "x": "Deep",
-          "y": 2.159
+          "y": 2.16
         },
         {
           "x": "FAD",
@@ -437,11 +437,11 @@
         },
         {
           "x": "Seagrass",
-          "y": 0.997
+          "y": 0.996
         },
         {
           "x": "Deep",
-          "y": 0.902
+          "y": 0.903
         },
         {
           "x": "Mangrove",
@@ -474,7 +474,7 @@
         },
         {
           "x": "Deep",
-          "y": 1.539
+          "y": 1.538
         },
         {
           "x": "Beach",
@@ -595,20 +595,20 @@
     {
       "municipality": "Atauro",
       "catch_preservation": "Box",
-      "count": 42,
-      "perc": 0.3405
+      "count": 43,
+      "perc": 0.3473
     },
     {
       "municipality": "Atauro",
       "catch_preservation": "Ice box",
-      "count": 7927,
-      "perc": 64.2695
+      "count": 7964,
+      "perc": 64.3296
     },
     {
       "municipality": "Atauro",
       "catch_preservation": "Open",
       "count": 2255,
-      "perc": 18.2828
+      "perc": 18.2149
     },
     {
       "municipality": "Atauro",
@@ -619,8 +619,8 @@
     {
       "municipality": "Atauro",
       "catch_preservation": "Shade",
-      "count": 2108,
-      "perc": 17.091
+      "count": 2116,
+      "perc": 17.0921
     },
     {
       "municipality": "Baucau",
@@ -656,31 +656,31 @@
       "municipality": "Bobonaro",
       "catch_preservation": "Box",
       "count": 1,
-      "perc": 0.106
+      "perc": 0.1054
     },
     {
       "municipality": "Bobonaro",
       "catch_preservation": "Ice box",
       "count": 9,
-      "perc": 0.9544
+      "perc": 0.9484
     },
     {
       "municipality": "Bobonaro",
       "catch_preservation": "Open",
-      "count": 894,
-      "perc": 94.8038
+      "count": 900,
+      "perc": 94.8367
     },
     {
       "municipality": "Bobonaro",
       "catch_preservation": "Other",
       "count": 2,
-      "perc": 0.2121
+      "perc": 0.2107
     },
     {
       "municipality": "Bobonaro",
       "catch_preservation": "Shade",
       "count": 37,
-      "perc": 3.9236
+      "perc": 3.8988
     },
     {
       "municipality": "Covalima",
@@ -947,7 +947,7 @@
     {
       "municipality": "Atauro",
       "gear": "Gill Net",
-      "cpue": 1.9625
+      "cpue": 1.9629
     },
     {
       "municipality": "Atauro",
@@ -957,7 +957,7 @@
     {
       "municipality": "Atauro",
       "gear": "Hand Line",
-      "cpue": 2.1643
+      "cpue": 2.1644
     },
     {
       "municipality": "Atauro",
@@ -967,12 +967,12 @@
     {
       "municipality": "Atauro",
       "gear": "Seine",
-      "cpue": 0.8562
+      "cpue": 0.856
     },
     {
       "municipality": "Atauro",
       "gear": "Spear Gun",
-      "cpue": 4.6403
+      "cpue": 4.638
     },
     {
       "municipality": "Atauro",
