@@ -2,51 +2,51 @@
   "n_surveys": [
     {
       "Area": "Atauro island",
-      "n": 37685
+      "n": 37713
     },
     {
       "Area": "North Coast",
-      "n": 33634
+      "n": 33665
     },
     {
       "Area": "South Coast",
-      "n": 16014
+      "n": 16010
     }
   ],
   "estimated_tons": [
     {
       "fish_group": "Small pelagics",
-      "tons": 30337
+      "tons": 30331
     },
     {
       "fish_group": "Large pelagics",
-      "tons": 10702
+      "tons": 10730
     },
     {
       "fish_group": "Small demersals",
-      "tons": 3237
+      "tons": 3240
     },
     {
       "fish_group": "Large demersals",
-      "tons": 3154
+      "tons": 3141
     },
     {
       "fish_group": "Other",
-      "tons": 2951
+      "tons": 2952
     }
   ],
   "estimated_revenue": [
     {
       "Area": "Atauro island",
-      "Estimated revenue": 13658747
+      "Estimated revenue": 13658839
     },
     {
       "Area": "North Coast",
-      "Estimated revenue": 131724498
+      "Estimated revenue": 131512534
     },
     {
       "Area": "South Coast",
-      "Estimated revenue": 23346567
+      "Estimated revenue": 23350504
     }
   ],
   "catch_habitat": [
@@ -55,7 +55,7 @@
       "data": [
         {
           "x": "Spear Gun",
-          "y": 7.165
+          "y": 7.163
         },
         {
           "x": "Gill Net",
@@ -84,11 +84,11 @@
       "data": [
         {
           "x": "Spear Gun",
-          "y": 2.499
+          "y": 2.451
         },
         {
           "x": "Hand Line",
-          "y": 1.822
+          "y": 1.823
         },
         {
           "x": "Gill Net",
@@ -113,7 +113,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 1.461
+          "y": 1.462
         },
         {
           "x": "Beach Seine",
@@ -146,7 +146,7 @@
         },
         {
           "x": "Hand Line",
-          "y": 0.485
+          "y": 0.49
         },
         {
           "x": "Long Line",
@@ -163,7 +163,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 1.328
+          "y": 1.327
         }
       ]
     },
@@ -196,19 +196,19 @@
       "data": [
         {
           "x": "Spear Gun",
-          "y": 10.565
+          "y": 10.401
         },
         {
           "x": "Hand Line",
-          "y": 8.972
+          "y": 8.973
         },
         {
           "x": "Long Line",
-          "y": 5.474
+          "y": 5.475
         },
         {
           "x": "Seine",
-          "y": 4.031
+          "y": 4.029
         },
         {
           "x": "Gill Net",
@@ -225,7 +225,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 5.745
+          "y": 5.747
         },
         {
           "x": "Hand Line",
@@ -254,7 +254,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 5.51
+          "y": 5.524
         },
         {
           "x": "Hand Line",
@@ -283,7 +283,7 @@
         },
         {
           "x": "Hand Line",
-          "y": 3.705
+          "y": 3.745
         },
         {
           "x": "Long Line",
@@ -304,7 +304,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 3.281
+          "y": 3.278
         }
       ]
     },
@@ -334,31 +334,31 @@
   "nutrients_per_catch": [
     {
       "nutrient_names": "Selenium",
-      "nut_rdi": 194.0683
+      "nut_rdi": 194.064
     },
     {
       "nutrient_names": "Protein",
-      "nut_rdi": 48.7895
+      "nut_rdi": 48.79
     },
     {
       "nutrient_names": "Zinc",
-      "nut_rdi": 31.1628
+      "nut_rdi": 31.1585
     },
     {
       "nutrient_names": "Calcium",
-      "nut_rdi": 14.2814
+      "nut_rdi": 14.2779
     },
     {
       "nutrient_names": "Vitamin A",
-      "nut_rdi": 13.292
+      "nut_rdi": 13.2942
     },
     {
       "nutrient_names": "Omega-3",
-      "nut_rdi": 8.6702
+      "nut_rdi": 8.6697
     },
     {
       "nutrient_names": "Iron",
-      "nut_rdi": 5.782
+      "nut_rdi": 5.7816
     }
   ],
   "nutrients_habitat": [
@@ -370,11 +370,11 @@
           "y": 4.375
         },
         {
-          "x": "Reef",
-          "y": 4.136
+          "x": "Seagrass",
+          "y": 4.137
         },
         {
-          "x": "Seagrass",
+          "x": "Reef",
           "y": 4.136
         },
         {
@@ -383,7 +383,7 @@
         },
         {
           "x": "Deep",
-          "y": 3.999
+          "y": 4
         },
         {
           "x": "Beach",
@@ -391,7 +391,7 @@
         },
         {
           "x": "FAD",
-          "y": 3.737
+          "y": 3.735
         }
       ]
     },
@@ -424,7 +424,7 @@
         },
         {
           "x": "FAD",
-          "y": 1.94
+          "y": 1.939
         }
       ]
     },
@@ -437,11 +437,11 @@
         },
         {
           "x": "Seagrass",
-          "y": 0.996
+          "y": 0.995
         },
         {
           "x": "Deep",
-          "y": 0.903
+          "y": 0.904
         },
         {
           "x": "Mangrove",
@@ -449,7 +449,7 @@
         },
         {
           "x": "Beach",
-          "y": 0.7
+          "y": 0.701
         },
         {
           "x": "FAD",
@@ -470,15 +470,15 @@
         },
         {
           "x": "FAD",
-          "y": 1.937
+          "y": 1.942
         },
         {
           "x": "Deep",
-          "y": 1.538
+          "y": 1.537
         },
         {
           "x": "Beach",
-          "y": 1.517
+          "y": 1.516
         },
         {
           "x": "Reef",
@@ -507,7 +507,7 @@
         },
         {
           "x": "FAD",
-          "y": 0.87
+          "y": 0.871
         },
         {
           "x": "Deep",
@@ -536,7 +536,7 @@
         },
         {
           "x": "FAD",
-          "y": 0.715
+          "y": 0.716
         },
         {
           "x": "Deep",
@@ -544,7 +544,7 @@
         },
         {
           "x": "Beach",
-          "y": 0.544
+          "y": 0.543
         },
         {
           "x": "Reef",
@@ -596,19 +596,19 @@
       "municipality": "Atauro",
       "catch_preservation": "Box",
       "count": 43,
-      "perc": 0.347
+      "perc": 0.3462
     },
     {
       "municipality": "Atauro",
       "catch_preservation": "Ice box",
-      "count": 7975,
-      "perc": 64.356
+      "count": 8003,
+      "perc": 64.4364
     },
     {
       "municipality": "Atauro",
       "catch_preservation": "Open",
       "count": 2255,
-      "perc": 18.1972
+      "perc": 18.1562
     },
     {
       "municipality": "Atauro",
@@ -620,7 +620,7 @@
       "municipality": "Atauro",
       "catch_preservation": "Shade",
       "count": 2117,
-      "perc": 17.0836
+      "perc": 17.0451
     },
     {
       "municipality": "Baucau",
@@ -746,25 +746,25 @@
       "municipality": "Lautem",
       "catch_preservation": "Box",
       "count": 4,
-      "perc": 0.5128
+      "perc": 0.4975
     },
     {
       "municipality": "Lautem",
       "catch_preservation": "Ice box",
       "count": 18,
-      "perc": 2.3077
+      "perc": 2.2388
     },
     {
       "municipality": "Lautem",
       "catch_preservation": "Open",
-      "count": 754,
-      "perc": 96.6667
+      "count": 778,
+      "perc": 96.7662
     },
     {
       "municipality": "Lautem",
       "catch_preservation": "Other",
       "count": 4,
-      "perc": 0.5128
+      "perc": 0.4975
     },
     {
       "municipality": "Lautem",
@@ -947,7 +947,7 @@
     {
       "municipality": "Atauro",
       "gear": "Gill Net",
-      "cpue": 1.9635
+      "cpue": 1.964
     },
     {
       "municipality": "Atauro",
@@ -957,7 +957,7 @@
     {
       "municipality": "Atauro",
       "gear": "Hand Line",
-      "cpue": 2.1647
+      "cpue": 2.1649
     },
     {
       "municipality": "Atauro",
@@ -1122,7 +1122,7 @@
     {
       "municipality": "Lautem",
       "gear": "Hand Line",
-      "cpue": 0.6012
+      "cpue": 0.602
     },
     {
       "municipality": "Lautem",
@@ -1132,7 +1132,7 @@
     {
       "municipality": "Lautem",
       "gear": "Spear Gun",
-      "cpue": 0.4777
+      "cpue": 0.5018
     },
     {
       "municipality": "Liquica",
@@ -1242,7 +1242,7 @@
     {
       "municipality": "Viqueque",
       "gear": "Hand Line",
-      "cpue": 0.5828
+      "cpue": 0.6134
     },
     {
       "municipality": "Viqueque",
