@@ -5783,8 +5783,8 @@
     {
       "date_bin_start": "2026-12-01",
       "nutrient": "zinc",
-      "nut_supply": 6.7223,
-      "nut_rdi": 44979.9939,
+      "nut_supply": 7.2202,
+      "nut_rdi": 48311.8452,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -5792,8 +5792,8 @@
     {
       "date_bin_start": "2026-12-01",
       "nutrient": "protein",
-      "nut_supply": 96017.7983,
-      "nut_rdi": 68437.4899,
+      "nut_supply": 103130.2278,
+      "nut_rdi": 73506.9336,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -5801,8 +5801,8 @@
     {
       "date_bin_start": "2026-12-01",
       "nutrient": "omega3",
-      "nut_supply": 1489.4937,
-      "nut_rdi": 16616.4884,
+      "nut_supply": 1599.8266,
+      "nut_rdi": 17847.3394,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -5810,8 +5810,8 @@
     {
       "date_bin_start": "2026-12-01",
       "nutrient": "calcium",
-      "nut_supply": 1001.1317,
-      "nut_rdi": 32823.9903,
+      "nut_supply": 1075.2896,
+      "nut_rdi": 35255.397,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -5819,8 +5819,8 @@
     {
       "date_bin_start": "2026-12-01",
       "nutrient": "iron",
-      "nut_supply": 9.5741,
-      "nut_rdi": 10677.0714,
+      "nut_supply": 10.2833,
+      "nut_rdi": 11467.9656,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -5828,8 +5828,8 @@
     {
       "date_bin_start": "2026-12-01",
       "nutrient": "vitaminA",
-      "nut_supply": 0.1573,
-      "nut_rdi": 10313.6114,
+      "nut_supply": 0.1689,
+      "nut_rdi": 11077.5826,
       "n_boats": 3796,
       "month": "December 2026",
       "year": "2026"
@@ -6223,48 +6223,48 @@
     {
       "date_bin_start": "2026-01-01",
       "nutrient": "zinc",
-      "nut_supply": 62.7185,
-      "nut_rdi": 35067.6809,
+      "nut_supply": 63.2165,
+      "nut_rdi": 35346.0959,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "nutrient": "protein",
-      "nut_supply": 1088188.9635,
-      "nut_rdi": 64811.731,
+      "nut_supply": 1095301.393,
+      "nut_rdi": 65235.3421,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "nutrient": "omega3",
-      "nut_supply": 15196.5927,
-      "nut_rdi": 14166.2132,
+      "nut_supply": 15306.9256,
+      "nut_rdi": 14269.0651,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "nutrient": "calcium",
-      "nut_supply": 8046.7927,
-      "nut_rdi": 22046.0074,
+      "nut_supply": 8120.9506,
+      "nut_rdi": 22249.1797,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "nutrient": "iron",
-      "nut_supply": 92.8124,
-      "nut_rdi": 8649.0014,
+      "nut_supply": 93.5216,
+      "nut_rdi": 8715.0898,
       "n_boats": 3796,
       "year": "2026"
     },
     {
       "date_bin_start": "2026-01-01",
       "nutrient": "vitaminA",
-      "nut_supply": 1.955,
-      "nut_rdi": 10712.0823,
+      "nut_supply": 1.9666,
+      "nut_rdi": 10775.921,
       "n_boats": 3796,
       "year": "2026"
     }
