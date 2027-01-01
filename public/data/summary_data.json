@@ -6,7 +6,7 @@
     },
     {
       "Area": "North Coast",
-      "n": 33665
+      "n": 33672
     },
     {
       "Area": "South Coast",
@@ -16,23 +16,23 @@
   "estimated_tons": [
     {
       "fish_group": "Small pelagics",
-      "tons": 30471
+      "tons": 30466
     },
     {
       "fish_group": "Large pelagics",
-      "tons": 10760
+      "tons": 10758
     },
     {
       "fish_group": "Small demersals",
-      "tons": 3243
+      "tons": 3242
     },
     {
       "fish_group": "Large demersals",
-      "tons": 3148
+      "tons": 3149
     },
     {
       "fish_group": "Other",
-      "tons": 2958
+      "tons": 2954
     }
   ],
   "estimated_revenue": [
@@ -42,7 +42,7 @@
     },
     {
       "Area": "North Coast",
-      "Estimated revenue": 131512534
+      "Estimated revenue": 131444394
     },
     {
       "Area": "South Coast",
@@ -113,7 +113,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 1.462
+          "y": 1.46
         },
         {
           "x": "Beach Seine",
@@ -254,7 +254,7 @@
         },
         {
           "x": "Gill Net",
-          "y": 5.524
+          "y": 5.516
         },
         {
           "x": "Hand Line",
@@ -334,31 +334,31 @@
   "nutrients_per_catch": [
     {
       "nutrient_names": "Selenium",
-      "nut_rdi": 194.0879
+      "nut_rdi": 194.0779
     },
     {
       "nutrient_names": "Protein",
-      "nut_rdi": 48.8009
+      "nut_rdi": 48.7981
     },
     {
       "nutrient_names": "Zinc",
-      "nut_rdi": 31.1655
+      "nut_rdi": 31.164
     },
     {
       "nutrient_names": "Calcium",
-      "nut_rdi": 14.2752
+      "nut_rdi": 14.275
     },
     {
       "nutrient_names": "Vitamin A",
-      "nut_rdi": 13.3014
+      "nut_rdi": 13.3005
     },
     {
       "nutrient_names": "Omega-3",
-      "nut_rdi": 8.6689
+      "nut_rdi": 8.6685
     },
     {
       "nutrient_names": "Iron",
-      "nut_rdi": 5.7807
+      "nut_rdi": 5.7805
     }
   ],
   "nutrients_habitat": [
@@ -387,7 +387,7 @@
         },
         {
           "x": "Beach",
-          "y": 3.985
+          "y": 3.986
         },
         {
           "x": "FAD",
@@ -408,7 +408,7 @@
         },
         {
           "x": "Beach",
-          "y": 2.824
+          "y": 2.825
         },
         {
           "x": "Mangrove",
@@ -449,7 +449,7 @@
         },
         {
           "x": "Beach",
-          "y": 0.701
+          "y": 0.7
         },
         {
           "x": "FAD",
@@ -478,7 +478,7 @@
         },
         {
           "x": "Beach",
-          "y": 1.516
+          "y": 1.518
         },
         {
           "x": "Reef",
@@ -503,7 +503,7 @@
         },
         {
           "x": "Beach",
-          "y": 0.887
+          "y": 0.888
         },
         {
           "x": "FAD",
@@ -544,7 +544,7 @@
         },
         {
           "x": "Beach",
-          "y": 0.543
+          "y": 0.544
         },
         {
           "x": "Reef",
@@ -776,7 +776,7 @@
       "municipality": "Liquica",
       "catch_preservation": "Box",
       "count": 3,
-      "perc": 0.2488
+      "perc": 0.2475
     },
     {
       "municipality": "Liquica",
@@ -787,20 +787,20 @@
     {
       "municipality": "Liquica",
       "catch_preservation": "Open",
-      "count": 1110,
-      "perc": 92.0398
+      "count": 1116,
+      "perc": 92.0792
     },
     {
       "municipality": "Liquica",
       "catch_preservation": "Other",
       "count": 9,
-      "perc": 0.7463
+      "perc": 0.7426
     },
     {
       "municipality": "Liquica",
       "catch_preservation": "Shade",
       "count": 84,
-      "perc": 6.9652
+      "perc": 6.9307
     },
     {
       "municipality": "Manatuto",
