@@ -16,37 +16,37 @@
   "estimated_tons": [
     {
       "fish_group": "Small pelagics",
-      "tons": 30466
+      "tons": 30463
     },
     {
       "fish_group": "Large pelagics",
-      "tons": 10758
+      "tons": 10768
     },
     {
       "fish_group": "Small demersals",
-      "tons": 3242
+      "tons": 3270
     },
     {
       "fish_group": "Large demersals",
-      "tons": 3149
+      "tons": 3102
     },
     {
       "fish_group": "Other",
-      "tons": 2954
+      "tons": 2940
     }
   ],
   "estimated_revenue": [
     {
       "Area": "Atauro island",
-      "Estimated revenue": 13662310
+      "Estimated revenue": 13717036
     },
     {
       "Area": "North Coast",
-      "Estimated revenue": 131444394
+      "Estimated revenue": 133040379
     },
     {
       "Area": "South Coast",
-      "Estimated revenue": 23350504
+      "Estimated revenue": 22870149
     }
   ],
   "catch_habitat": [
